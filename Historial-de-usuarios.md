@@ -527,7 +527,7 @@
 ## HU002 Clasificación por series y subseries
 
 | HU002 | Clasificación por series y subseries | Responsable |
-|-------|-------------------------------------|-------------|
+|-------|----------------------------------------|-------------|
 | Elemento | Descripción | Genesis Navas |
 | Usuario | Como usuario con permisos, quiero asignar series y subseries a documentos, para mantener el orden archivístico. | |
 | Criterios de aceptación | - Asignación automática según reglas predefinidas.<br>- Reasignación manual validada.<br>- Registro en auditoría. | |
