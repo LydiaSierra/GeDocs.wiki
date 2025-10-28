@@ -1,0 +1,1 @@
+¡Bienvenidos a la wiki del Proyecto formativo Gestión Documental 1 y 2!
