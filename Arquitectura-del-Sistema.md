@@ -51,4 +51,10 @@
 
 ## Mock up 
 
-[Figma]
+# GRUPO 1
+
+https://www.figma.com/proto/CivbQzrHOjt1lqVruvMF9x/Gesti%C3%B3n-Documental?page-id=0%3A1&node-id=15-6&starting-point-node-id=15%3A6&scaling=scale-down&content-scaling=fixed&t=jiVPL1byXBvhk6mn-1
+
+# GRUPO 2
+
+https://www.figma.com/design/7kTeyMAyVh9oQn0y6fGXc9/Pagina-Gestion-Documental?node-id=0-1&t=WaxfNbHaymlqyKlI-1
