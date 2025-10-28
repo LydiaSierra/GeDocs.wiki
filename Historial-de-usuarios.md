@@ -719,3 +719,5 @@
 | Estimable | Medible en esfuerzo de desarrollo considerando validación de archivos y seguridad. | |
 | Pequeña | Puede dividirse en tareas (carga, validación, metadatos, trazabilidad). | |
 | Testeable | Validable subiendo distintos documentos y verificando trazabilidad y disponibilidad. | |
+
+---
