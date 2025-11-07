@@ -47,7 +47,7 @@
 - Github.
 - React v19.1.
 - Tailwind CSS v4.1.
-- Next.js v15.4.6.
+- Laravel.
 
 ## Mock up 
 
