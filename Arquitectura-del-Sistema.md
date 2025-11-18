@@ -4,31 +4,31 @@
 ![image](https://github.com/Sebastian18131/proyecto_gestion_1/blob/cd34d2a6bd56f234448f1626ea6b6ae6aa7f3ff8/diagrama_funcional1.drawio.png)
 
 ## Diagrama funcional GRUPO 2
-![image](https://github.com/Joalregra/Proyecto-formativo-Gestion_Documental/blob/main/diagrama_funcional2.png)
+
 
 ## Diagrama de componentes GRUPO 1
-![image](https://github.com/Sebastian18131/proyecto_gestion_1/blob/cd34d2a6bd56f234448f1626ea6b6ae6aa7f3ff8/diagrama_componentes1.png)
+
 
 ## Diagrama de componentes GRUPO 2
-![image](https://github.com/Joalregra/Proyecto-formativo-Gestion_Documental/blob/400b9a23c4448bf15e4f32630b3d04ff0fef2e2d/diagrama_componentes2.png)
+
 
 ## Diagrama de despliegue GRUPO 1
-![image](https://github.com/Sebastian18131/proyecto_gestion_1/blob/cd34d2a6bd56f234448f1626ea6b6ae6aa7f3ff8/Diagrama%20de%20despliegue1.drawio.png)
+
 
 ## Diagrama de despliegue GRUPO 2
-![image](https://github.com/Joalregra/Proyecto-formativo-Gestion_Documental/blob/f7eaf43e22ebd8e22f0ac83d8a6d02599090ffc6/diagrama%20de%20despliegue2.drawio.png)
+
 
 ## Diagrama de clases GRUPO 1
-![image](https://github.com/Sebastian18131/proyecto_gestion_1/blob/cd34d2a6bd56f234448f1626ea6b6ae6aa7f3ff8/diagrama_clase1.drawio.png)
+
 
 ## Diagrama de clases GRUPO 2
-![image](https://github.com/Joalregra/Proyecto-formativo-Gestion_Documental/blob/400b9a23c4448bf15e4f32630b3d04ff0fef2e2d/diagrama_de_clases2.png)
+
 
 ## Diagrama de navegación GRUPO 1
-![image](https://github.com/Sebastian18131/proyecto_gestion_1/blob/cd34d2a6bd56f234448f1626ea6b6ae6aa7f3ff8/diagrama_navegacion1.png)
+
 
 ## Diagrama de navegación GRUPO 2
-![image](https://github.com/Joalregra/Proyecto-formativo-Gestion_Documental/blob/400b9a23c4448bf15e4f32630b3d04ff0fef2e2d/diagrama_navegacion2.png)
+
 
 ## Estilo Arquitectónico
 
