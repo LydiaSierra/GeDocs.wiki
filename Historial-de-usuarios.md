@@ -1,4 +1,4 @@
-# GRUPO 1
+
 # HU001  Registro, Autenticación y Recuperación de Contraseña
 
 | HU001 | Registro, Autenticación y Recuperación de Contraseña | Responsable |
