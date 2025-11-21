@@ -42,7 +42,7 @@
 | Prototipo                 | Pantalla de gestión de fichas con tabla, formulario y filtros |
 | Criterio                  | Revisión |
 | Independiente             | Funciona sin depender de otros módulos |
-| Negociable                | Estructura editable por ficha |
+| Negociable                | Editable por ficha |
 | Valiosa                   | Organización de trabajo por grupos |
 | Estimable                 | Medible en esfuerzo de desarrollo y pruebas |
 | Pequeña                   | Implementable en un sprint |
@@ -109,8 +109,8 @@
 | HU007 | Gestión de Plazos y Generación de Actas | Responsable |
 |-------|----------------------------------------|-------------|
 | Elemento | Descripción |  |
-| Usuario                   | Como dependencia o sistema quiero configurar plazos, generar actas y exportar TRD para garantizar cumplimiento normativo |
-| Criterios de Aceptación   | - Configuración de plazos<br>- Generación automática de actas<br>- Exportación de TRD en Excel<br>- Directorio configurable |
+| Usuario                   | Como dependencia o sistema quiero configurar plazos, generar actas y exportar Tabla de Retenciónn Documental para garantizar cumplimiento normativo |
+| Criterios de Aceptación   | - Configuración de plazos<br>- Generación automática de actas<br>- Exportación de Tabla de Retención Documental en Excel<br>- Directorio configurable |
 | Prototipo                 | Calendario de plazos, vista de actas y exportador de TRD |
 | Criterio                  | Revisión |
 | Independiente             | Funciona sin depender de otros módulos |
