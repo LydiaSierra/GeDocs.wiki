@@ -5,34 +5,25 @@
 
 
 
-## Diagrama funcional GRUPO 1
+## Diagrama funcional 
 
 
-## Diagrama funcional GRUPO 2
+
+## Diagrama de componentes 
 
 
-## Diagrama de componentes GRUPO 1
+
+## Diagrama de despliegue
 
 
-## Diagrama de componentes GRUPO 2
 
 
-## Diagrama de despliegue GRUPO 1
+## Diagrama de clases 
 
 
-## Diagrama de despliegue GRUPO 2
 
+## Diagrama de navegación 
 
-## Diagrama de clases GRUPO 1
-
-
-## Diagrama de clases GRUPO 2
-
-
-## Diagrama de navegación GRUPO 1
-
-
-## Diagrama de navegación GRUPO 2
 
 
 ## Estilo Arquitectónico
