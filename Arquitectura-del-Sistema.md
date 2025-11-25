@@ -16,6 +16,7 @@
 
 
 ## Diagrama de clases 
+<img width="891" height="574" alt="Diagrama de clases drawio" src="https://github.com/user-attachments/assets/ca28f72f-c95f-45d7-a35b-ecfafa8201f5" />
 
 
 
