@@ -24,7 +24,7 @@
 
 ## Estilo Arquitectónico
 
-### Microservicios
+### monolítico
  
 ## Componentes principales
 
