@@ -14,15 +14,12 @@
 <img width="991" height="824" alt="Diagrama de implementación drawio" src="https://github.com/user-attachments/assets/567af558-cdd1-4ed8-84da-5205f250a62b" />
 
 
-
-
 ## Diagrama de clases 
 <img width="891" height="574" alt="Diagrama de clases drawio" src="https://github.com/user-attachments/assets/ca28f72f-c95f-45d7-a35b-ecfafa8201f5" />
 
 
-
 ## Diagrama de navegación 
-
+<img width="586" height="721" alt="Diagrama de navegacion  drawio" src="https://github.com/user-attachments/assets/f38310ec-9961-438c-951f-5d6053c6c29f" />
 
 
 ## Estilo Arquitectónico
