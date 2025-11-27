@@ -10,7 +10,8 @@
 
 
 
-## Diagrama de despliegue
+## Diagrama de implementación
+<img width="991" height="824" alt="Diagrama de implementación drawio" src="https://github.com/user-attachments/assets/567af558-cdd1-4ed8-84da-5205f250a62b" />
 
 
 
