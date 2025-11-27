@@ -35,10 +35,10 @@
 
 ## Tecnologías y herramientas usadas
 - Visual Code.
-- MySQL v8.0.
+- MySQL.
 - Github.
-- React v19.1.
-- Tailwind CSS v4.1.
+- React.
+- Tailwind CSS.
 - Laravel.
 
 ## Mock up 
