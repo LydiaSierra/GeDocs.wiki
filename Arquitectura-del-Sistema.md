@@ -19,7 +19,7 @@
 
 
 ## Diagrama de navegación 
-<img width="586" height="721" alt="Diagrama de navegacion  drawio" src="https://github.com/user-attachments/assets/f38310ec-9961-438c-951f-5d6053c6c29f" />
+<img width="706" height="551" alt="Diagrama de navegacion drawio" src="https://github.com/user-attachments/assets/88508e6f-c44c-4145-a51f-7c3aa8b32913" />
 
 
 ## Estilo Arquitectónico
