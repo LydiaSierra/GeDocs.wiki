@@ -20,9 +20,37 @@
 |Julio Alexis Hoyos           |3145145674|frontEnd               |
 
 # Licencias del proyecto
-# Referencias y proyectos relacionados
 
-## Referencias y proyectos relacionados
+### Licencia principal
+- El proyecto se distribuye bajo licencia MIT, que permite:
+  - Uso libre del software para cualquier propósito.
+  - Modificación y redistribución del código.
+  - Inclusión en proyectos comerciales o privados.
+  - Obligación de mantener el aviso de copyright y la licencia.
+
+### Licencias de dependencias
+- **React** – MIT License  
+- **Tailwind CSS** – MIT License  
+- **Laravel** – MIT License  
+- **MySQL** – GPL (General Public License)  
+- **OAuth2 / JWT** – Apache 2.0 License  
+- **Docker** – Apache 2.0 License  
+- **GitHub Actions** – MIT License  
+
+
+### Consideraciones normativas
+- Cumplimiento con la Ley 594 de 2000 (Ley General de Archivos en Colombia).  
+- Referencia a estándares internacionales como ISO 15489 (gestión documental) y ISO 14721 OAIS (preservación digital).  
+- Las licencias de software se alinean con la normativa de preservación y acceso documental.
+
+### Conclusión
+La combinación de licencia MIT para el proyecto y las licencias abiertas de las dependencias garantiza:
+- **Flexibilidad** para desarrolladores y usuarios.  
+- **Compatibilidad** con proyectos comerciales y académicos.  
+- **Cumplimiento normativo** en gestión documental y preservación digital.
+
+
+# Referencias y proyectos relacionados
 
 ### Referencias normativas y técnicas
 
