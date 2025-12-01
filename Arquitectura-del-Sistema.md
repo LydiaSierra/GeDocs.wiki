@@ -7,7 +7,7 @@
 <img width="791" height="441" alt="Diagrama funcional drawio" src="https://github.com/user-attachments/assets/ddea8e73-32fd-48bf-8372-dcb7abb036e3" />
 
 ## Diagrama de componentes 
-
+<img width="741" height="281" alt="Diagrama de componentes drawio" src="https://github.com/user-attachments/assets/9badb810-a7a7-4296-ba4d-bcf3dd960d62" />
 
 
 ## Diagrama de implementación
