@@ -22,7 +22,7 @@
 # Licencias del proyecto
 
 ### Licencia principal
-- El proyecto se distribuye bajo licencia MIT, que permite:
+  - El proyecto se distribuye bajo licencia MIT, que permite:
   - Uso libre del software para cualquier propósito.
   - Modificación y redistribución del código.
   - Inclusión en proyectos comerciales o privados.
