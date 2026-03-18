@@ -1,7 +1,7 @@
 # Diagramas Generales
 
 ## Diagama Base De Datos
-<img width="882" height="526" alt="Diagrama sin título-Diagrama_Base de datos 1 y 2 drawio (1)" src="https://github.com/user-attachments/assets/6160c1f0-732a-4282-82f5-109a09252cde" />
+![base de datos](https://github.com/user-attachments/assets/fcd167eb-62ea-4a7a-bc58-2d93335a6393)
 
 ## Diagrama funcional 
 <img width="791" height="441" alt="Diagrama funcional drawio" src="https://github.com/user-attachments/assets/ddea8e73-32fd-48bf-8372-dcb7abb036e3" />
