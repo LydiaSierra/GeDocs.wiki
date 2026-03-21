@@ -84,5 +84,5 @@ Los flujos describen paso a paso cómo interactúan los actores con el sistema e
 4. Visualización en bandeja de archivadas.  
 
 
-# Demostraciones Captura de pantalla
+# Demostración
 <img width="1067" height="549" alt="Captura de pantalla 2026-03-21 031706" src="https://github.com/user-attachments/assets/5d50689c-6073-4cb6-9fe8-c93cb596c02a" />
