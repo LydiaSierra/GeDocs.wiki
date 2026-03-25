@@ -1,31 +1,26 @@
 # Backlog de arquitectura.
 
-
-### Infraestructura 
-- [x] Configurar entornos de pruebas, preproducción y producción.    
-
-### Frontend (React + Tailwind)  
-- [x] Crear header de accesibilidad. 
-- [x] Crear sidebar lateral de accesibilidad.  
-
-### Backend (Laravel)
-- [x] Configurar autenticación.  
-- [x] Implementar gestión de usuarios y roles.  
-- [x] Desarrollar módulo de PQRS.  
-- [x] Crear módulo de TRD (Tablas de Retención Documental).    
-- [x] Integrar motor de notificaciones (correo, alertas internas).  
-- [x] Optimizar conversión PDF/A.  
-
 ### Base de Datos (MySQL)
-- [x] Definir modelo entidad-relación completo.     
+- [x] Definir modelo entidad-relación completo. 
+    
+![base de datos](https://github.com/user-attachments/assets/31dffca7-c6cb-4f75-aa6c-5dafd6695d5d)
 
 ### Servicios Externos
-- [x] Integrar servicio de notificaciones externas (correo).    
+
+- [x] Integrar servicio de notificaciones externas (correo).   
+
+<img width="308" height="636" alt="Captura de pantalla 2026-03-25 132856" src="https://github.com/user-attachments/assets/e6491f0b-8ddc-47c9-8e77-a6c17c6094eb" />
 
 ### Documentación
-- [X] Crear diagramas de componentes y despliegue.  [ir a Diagrama Generales](Arquitectura-del-Sistema.md#diagramas-generales) 
+
+- [X] Crear diagramas de componentes.
+
+ <img width="741" height="281" alt="Diagrama de componentes drawio" src="https://github.com/user-attachments/assets/9badb810-a7a7-4296-ba4d-bcf3dd960d62" /> 
+
 - [X] Redactar glosario de términos técnicos.  
-- [X] Elaborar tabla de trazabilidad HU - Módulo - Componente.  
+
+<img width="611" height="595" alt="Captura de pantalla 2026-03-25 132118" src="https://github.com/user-attachments/assets/29e0f939-c2be-4eda-a1c4-1cc2128e3464" />
+
 
 # Historias implementadas.
 
