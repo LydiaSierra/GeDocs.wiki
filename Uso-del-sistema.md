@@ -12,7 +12,7 @@ Los siguientes casos de uso representan las interacciones más relevantes entre 
 
 - Arquitectura de Información: Gestionar la estructura de carpetas tipo Google Drive y asignarles plazos de entrega (HU004, HU006).
 
--Gestión de Grupos: Administrar fichas y asociar documentos a grupos específicos (HU011).
+- Gestión de Grupos: Administrar fichas y asociar documentos a grupos específicos (HU011).
 
 - Mantenimiento: Gestionar la papelera, restaurar archivos y consultar (HU010, HU012).
 
