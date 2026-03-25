@@ -11,12 +11,6 @@
 
 - Link: https://github.com/
 
-# Readme.
-
-## Proyecto formativo Gestión Documental.
-### Para poder comenzar a desarrollar.
-
-
 # Requirements 
 - Visual Code.
 - Trae.
