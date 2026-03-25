@@ -10,7 +10,7 @@ Los siguientes casos de uso representan las interacciones más relevantes entre 
 
 - Configuración Normativa: Definir la jerarquía de Series y Subseries Documentales (HU003).
 
-- Arquitectura de Información: Gestionar la estructura de carpetas tipo Google Drive y asignarles plazos de entrega (HU004, HU006).
+- Gobernanza y Plazos: Establecer fechas límite de entrega y supervisar la generación automática de actas con Radicados Únicos (HU006, HU007).
 
 - Gestión de Grupos: Administrar fichas y asociar documentos a grupos específicos (HU011).
 
@@ -31,38 +31,57 @@ Los siguientes casos de uso representan las interacciones más relevantes entre 
 
 Los flujos describen paso a paso cómo interactúan los actores con el sistema en los procesos clave:
 
+## Acceso, Seguridad y Recuperación (HU001)
+
+- Autenticación: El usuario ingresa sus credenciales; el sistema valida la identidad y genera un token de sesión seguro.
+
+- Recuperación de Cuenta: Ante el olvido de contraseña, el sistema envía un token temporal al correo registrado para permitir el cambio seguro.
+
+## Gestión de Usuarios, Roles y Permisos (HU002)
+
+- Administración de Perfiles: El Super Administrador crea o edita usuarios asignándoles una Dependencia y un Rol específico.
+
+- Activación Selectiva: Desactivar usuarios sin perder su historial de acciones en el sistema.
+
+- Sincronización de Permisos: Cualquier cambio en el rol del usuario se refleja inmediatamente en su panel de navegación y capacidades dentro de la plataforma.
+
 ## Configuración de la Estructura Documental (HU003, HU004)
 
-- El Super Administrador define las Series y Subseries según la normativa ISO 15489.
+- Definición Normativa: El Administrador crea las Series y Subseries, asignando códigos únicos y descripciones.
 
-- Se crea la estructura de carpetas heredando o asignando estas series.
+- Jerarquización de Carpetas: Se construye una estructura jerárquica tipo explorador de archivos donde las carpetas se vinculan a las series/subseries definidas.
 
-- Se establecen los plazos de entrega y alertas para carpetas específicas. 
+- Herencia de Clasificación: Los documentos que se carguen en estas carpetas heredan automáticamente la clasificación y los permisos de acceso de la carpeta padre.
 
-## Carga y Preservación Digital (HU005, HU007)
+## Carga, Preservación y Radicación (HU005, HU007)
 
-- El Usuario carga archivos PDF.
+- Validación de Integridad: Al cargar un PDF, el sistema verifica que no sea un duplicado.
 
-- El sistema valida que no sea un duplicado mediante Hash SHA-256.
+- Conversión Automática: Un asíncrono transforma el archivo original al formato de preservación a largo plazo PDF/A.
 
-- Se ejecuta un proceso asíncrono que convierte el archivo a PDF/A para preservación a largo plazo.
+- Asignación de Radicado: Tras la carga exitosa, el sistema genera automáticamente un Acta con Radicado Único Correlativo, que sirve como evidencia legal del evento.
 
-- El sistema genera automáticamente un Acta con Radicado Único.  
+## Control de Plazos y Notificaciones (HU006, HU013)
 
-## Búsqueda y Recuperación Masiva (HU008, HU009)
+- Establecimiento de Fechas: El Administrador asigna plazos de entrega a carpetas o fichas específicas.
 
-- El Usuario aplica filtros combinados (Ficha + Serie + Rango de fechas).
+- Alertas Preventivas: El motor de notificaciones dispara avisos automáticos al usuario día antes del vencimiento.
 
-- El sistema resalta los términos encontrados en los resultados.
+- Cierre de Ciclo: Al vencer el plazo, el sistema bloquea automáticamente la carga de nuevos archivos.
 
-- El usuario selecciona múltiples documentos o carpetas completas.
+## Búsqueda, Filtros y Descarga Masiva (HU008, HU009)
 
-- El sistema genera un archivo ZIP manteniendo la estructura jerárquica original para la descarga.  
+- Consulta Avanzada: El usuario localiza información aplicando filtros combinados por ficha, serie, rango de fechas o contenido.
 
-## Trazabilidad y Seguridad (HU010, HU012)
+- Preservación de Jerarquía: La descarga masiva mantiene exactamente la misma estructura de carpetas definida en el sistema para facilitar el acceso.
 
-- Al eliminar un documento, este pasa a una Papelera.
+## Gestión de Fichas y Grupos (HU011)
 
-- El sistema dispara alertas automáticas ante acciones.
+- Agrupación Logística: El administrador crea Fichas de Grupos, permitiendo que toda la documentación técnica y administrativa se asocie a este código identificador.
 
 
+## Trazabilidad y Papelera (HU010, HU012)
+
+- Ciclo de Eliminación: Los documentos eliminados se mueven a una Papelera.
+
+- Restauración: El sistema permite recuperar el archivo con todos sus metadatos.
