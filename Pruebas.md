@@ -2,7 +2,7 @@
 
 Este plan corresponde principalmente a Pruebas Funcionales de Caja Negra.
 
-Se dividen específicamente en tres categorías según lo que redactaste:
+Se dividen específicamente en tres categorías:
 
 - Pruebas Funcionales (P-01 a P-04, P-07 a P-09): Validan que el sistema haga lo que debe (subir archivos, generar hashes y mostrar metadatos).
 - Pruebas de Integración (P-05 y P-06): Verifican que el módulo de GeDocs se comunique correctamente con el sistema de PQRs.
