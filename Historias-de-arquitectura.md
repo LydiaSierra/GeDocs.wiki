@@ -1,8 +1,7 @@
 # Backlog de arquitectura.
 
 
-### Infraestructura
-- [X] Definir entorno de desarrollo local (Docker, VS Code, GitHub).  
+### Infraestructura 
 - [x] Configurar entornos de pruebas, preproducción y producción.    
 
 ### Frontend (React + Tailwind)  
@@ -24,7 +23,7 @@
 - [x] Integrar servicio de notificaciones externas (correo).    
 
 ### Documentación
-- [X] Crear diagramas de componentes y despliegue.  
+- [X] Crear diagramas de componentes y despliegue.  [ir](#)
 - [X] Redactar glosario de términos técnicos.  
 - [X] Elaborar tabla de trazabilidad HU - Módulo - Componente.  
 
