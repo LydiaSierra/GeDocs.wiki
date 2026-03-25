@@ -235,7 +235,7 @@
 | Usuario | Como Usuario con permisos quiero descargar documentos individual o masivamente para acceder a archivos offline. | |
 | Criterios de Aceptación | - Descarga individual en formato PDF/A <br> - Selección múltiple con checkbox o Ctrl+Click <br> - Descarga de carpetas completas en ZIP <br> - Mantenimiento de estructura de carpetas en ZIP  | |
 | Prototipo |- Menú contextual con opciones de descarga, selector múltiple y barra de progreso para generación de ZIP|
-| Notas Técnicas |- - Descarga individual mediante menú contextual o botón directo<br> - Generación de ZIP<br> - Notificación al completar descarga | |
+| Notas Técnicas |- Descarga individual mediante menú contextual o botón directo<br> - Generación de ZIP<br> - Notificación al completar descarga | |
 | Criterio | Revisión | |
 | Independiente | Funciona sin depender de otros módulos | |
 | Negociable |formatos de descarga según normativa | |
