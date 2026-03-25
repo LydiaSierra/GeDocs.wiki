@@ -1,23 +1,17 @@
 # Equipo de desarrollo 
 
 # GRUPO 1
-|Nombre                       |Whatsapp  |Rol                    |
-|-----------------------------|----------|-----------------------|  
-|Genesis Elizabeth Navas Lara |3108903096|Documentación          |
-|Juan Manuel Velez            |3204524334|BackEnd                |
-|Lidya Sierra                 |3204210510|Scrum Master/fronEnd   |
-|Luisa Coys                   |3233835245|Frontend               |
-|Sebastian Catellanos         |3008873090|BackEnd                |
-
-
-# GRUPO 2
-|Nombre                       |Whatsapp  |Rol                    |
-|-----------------------------|----------|-----------------------|  
-|Genesis Elizabeth Navas Lara |3108903096|Documentación          |
-|Johan Alexis Rendón Granada  |3228146462|Scrum Master/Back End  |
-|Juan Camilo Sanchez Fernandez|3128551477|BackEnd                |
-|Juan Manuel Rios Ricaurte    |3014898507|frontEnd               |
-|Julio Alexis Hoyos           |3216604523|frontEnd               |
+|Nombre                       |Rol                    |
+|-----------------------------|-----------------------|  
+|Genesis Elizabeth Navas Lara |Documentación          |
+|Juan Manuel Velez            |BackEnd                |
+|Lydia Sierra                 |Scrum Master/fronEnd   |
+|Luisa Coy                    |Frontend               |
+|Sebastian Catellanos         |BackEnd                |
+|Johan Alexis Rendón          |Scrum Master/Back End  |
+|Juan Camilo Sanchez Fernandez|BackEnd                |
+|Juan Manuel Rios Ricaurte    |frontEnd               |
+|Julio Alexis Hoyos           |frontEnd               |
 
 # Licencias del proyecto
 
@@ -42,12 +36,6 @@
 - Cumplimiento con la Ley 594 de 2000 (Ley General de Archivos en Colombia).  
 - Referencia a estándares internacionales como ISO 15489 (gestión documental) y ISO 14721 OAIS (preservación digital).  
 - Las licencias de software se alinean con la normativa de preservación y acceso documental.
-
-### Conclusión
-La combinación de licencia MIT para el proyecto y las licencias abiertas de las dependencias garantiza:
-- **Flexibilidad** para desarrolladores y usuarios.  
-- **Compatibilidad** con proyectos comerciales y académicos.  
-- **Cumplimiento normativo** en gestión documental y preservación digital.
 
 
 # Referencias y proyectos relacionados
