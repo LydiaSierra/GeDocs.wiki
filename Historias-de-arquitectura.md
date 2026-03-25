@@ -23,10 +23,6 @@
 ### Servicios Externos
 - [x] Integrar servicio de notificaciones externas (correo).    
 
-### Seguridad
-- [x] Implementar control de acceso por rol.   
-- [x] Definir contraseñas y recuperación segura.   
-
 ### Documentación
 - [X] Crear diagramas de componentes y despliegue.  
 - [X] Redactar glosario de términos técnicos.  
