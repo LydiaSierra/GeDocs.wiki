@@ -3,40 +3,34 @@
 
 ### Infraestructura
 - [X] Definir entorno de desarrollo local (Docker, VS Code, GitHub).  
-- [ ] Configurar entornos de pruebas, preproducción y producción.  
-- [ ] Documentar políticas de despliegue y rollback.  
+- [x] Configurar entornos de pruebas, preproducción y producción.    
 
 ### Frontend (React + Tailwind)  
-- [ ] Crear header de accesibilidad. 
-- [ ] Crear sidebar lateral de accesibilidad. 
-- [ ] Diseñar componentes reutilizables.  
+- [x] Crear header de accesibilidad. 
+- [x] Crear sidebar lateral de accesibilidad.  
 
 ### Backend (Laravel)
-- [ ] Configurar autenticación.  
-- [ ] Implementar gestión de usuarios y roles.  
-- [ ] Desarrollar módulo de PQRS.  
-- [ ] Crear módulo de TRD (Tablas de Retención Documental).    
-- [ ] Integrar motor de notificaciones (correo, alertas internas).  
-- [ ] Optimizar conversión PDF/A.  
+- [x] Configurar autenticación.  
+- [x] Implementar gestión de usuarios y roles.  
+- [x] Desarrollar módulo de PQRS.  
+- [x] Crear módulo de TRD (Tablas de Retención Documental).    
+- [x] Integrar motor de notificaciones (correo, alertas internas).  
+- [x] Optimizar conversión PDF/A.  
 
 ### Base de Datos (MySQL)
-- [ ] Definir modelo entidad-relación completo.  
-- [ ] Crear índices para búsquedas avanzadas.     
+- [x] Definir modelo entidad-relación completo.     
 
 ### Servicios Externos
-- [ ] Integrar servicio de notificaciones externas (correo, SMS).    
+- [x] Integrar servicio de notificaciones externas (correo).    
 
 ### Seguridad
-- [ ] Implementar control de acceso por rol en todos los módulos.   
-- [ ] Definir políticas de contraseñas y recuperación segura.  
-- [ ] Realizar pruebas de penetración y auditoría de seguridad.  
+- [x] Implementar control de acceso por rol.   
+- [x] Definir contraseñas y recuperación segura.   
 
 ### Documentación
 - [X] Crear diagramas de componentes y despliegue.  
 - [X] Redactar glosario de términos técnicos.  
-- [ ] Documentar licencias y dependencias.  
 - [X] Elaborar tabla de trazabilidad HU - Módulo - Componente.  
-
 
 # Historias implementadas.
 
