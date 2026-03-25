@@ -23,7 +23,7 @@
 - [x] Integrar servicio de notificaciones externas (correo).    
 
 ### Documentación
-- [X] Crear diagramas de componentes y despliegue.  [ir](#Diagrama-Base-de-Datos)
+- [X] Crear diagramas de componentes y despliegue.  [ir](#diagrama-base-de-datos)
 - [X] Redactar glosario de términos técnicos.  
 - [X] Elaborar tabla de trazabilidad HU - Módulo - Componente.  
 
