@@ -254,4 +254,50 @@ PF-12 | Notificaciones | Lista renderizada
 PF-13 | Índice electrónico | Tabla visible
 PF-14 | Formularios | Validaciones activas
 
+---
 
+# Contexto del Proceso de Pruebas
+
+## Contexto de Ejecución
+
+El proceso de pruebas del sistema GeDocs fue realizado bajo un enfoque de aseguramiento de calidad (QA), combinando pruebas funcionales, unitarias y manuales.
+
+Las pruebas fueron ejecutadas en un entorno controlado de desarrollo utilizando metodología iterativa y control de versiones mediante Git, permitiendo la identificación y corrección progresiva de incidencias antes del despliegue final.
+
+El objetivo principal fue validar:
+
+- Correcto funcionamiento del sistema documental.
+- Integridad de los registros archivísticos.
+- Cumplimiento de reglas de negocio.
+- Experiencia de usuario y comportamiento visual.
+
+---
+
+## Pruebas Manuales
+
+Durante la fase se realizaron revisiones manuales sobre los módulos principales del sistema, identificando incidencias relacionadas con:
+
+- Ajustes visuales (UI/UX)
+- Validaciones de formularios
+- Comportamientos responsive
+- Control de accesos por rol
+
+Las incidencias detectadas fueron registradas, corregidas y verificadas nuevamente hasta lograr estabilidad funcional completa.
+
+---
+
+## Resultados
+
+| Aspecto Evaluado | Resultado |
+|---|---|
+| Funcionalidad general | Aprobada |
+| Validaciones de sistema | Correctas |
+| Seguridad por roles | Verificada |
+| Integración de módulos | Estable |
+| Experiencia de usuario | Optimizada |
+
+---
+
+Las pruebas confirma que el sistema GeDocs cumple con los criterios funcionales y técnicos definidos, garantizando un comportamiento estable previo a su implementación final.
+
+**Anexos:** La evidencia completa de ejecución de pruebas se encuentra documentada en los anexos PDF del  proyecto.
