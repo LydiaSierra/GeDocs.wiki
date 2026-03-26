@@ -298,6 +298,51 @@ Las incidencias detectadas fueron registradas, corregidas y verificadas nuevamen
 
 ---
 
+
+# Pruebas de Rendimiento y Accesibilidad
+
+Estas pruebas corresponden a la evaluación no funcional del sistema GeDocs, enfocadas en medir el rendimiento, la optimización de recursos y la accesibilidad de la aplicación.
+
+---
+
+## Resultados de Rendimiento
+
+Se identificaron los siguientes hallazgos:
+
+- Tiempos altos de carga inicial (LCP).
+- Bloqueo del hilo principal por ejecución prolongada de JavaScript.
+- Uso de imágenes sin optimización.
+- Carga de recursos innecesarios en la aplicación.
+- Latencia en la respuesta del servidor.
+
+---
+
+## Resultados de Accesibilidad
+
+Se detectaron oportunidades de mejora en:
+
+- Imágenes sin atributos ALT.
+- Elementos sin etiquetas (labels) en formularios.
+- Bajo contraste en textos y botones.
+- Componentes sin nombres accesibles.
+---
+
+## Módulos Evaluados
+
+Las pruebas de rendimiento se aplicaron en los siguientes módulos del sistema:
+
+- Login
+- Registro
+- Dashboard
+- Explorer de archivos
+- PQRSD
+- Perfil de usuario
+- Índice electrónico
+- Dependencias
+- Solicitudes
+
+---
+
 Las pruebas confirma que el sistema GeDocs cumple con los criterios funcionales y técnicos definidos, garantizando un comportamiento estable previo a su implementación final.
 
 **Anexos:** La evidencia completa de ejecución de pruebas se encuentra documentada en los anexos PDF del  proyecto.
