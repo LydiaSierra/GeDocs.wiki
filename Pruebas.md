@@ -7,7 +7,7 @@
    - Consultas
    - UX / interfaz
 
-- Pruebas Unitarias de Caja Blanca — Backend (PU-01 - PU-48)
+- Pruebas Unitarias de Caja Blanca — Backend (PU-01 - PU-48) PEST
 
   - Controladores
   - Validaciones
@@ -16,7 +16,7 @@
   - Índice electrónico
   - Seguridad
 
-- Pruebas Unitarias de Caja Blanca — Frontend (PF-01 - PF-14)
+- Pruebas Unitarias de Caja Blanca — Frontend (PF-01 - PF-14) VITE
 
   - Formularios
   - Renderizado UI
