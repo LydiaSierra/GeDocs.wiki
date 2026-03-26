@@ -3,7 +3,7 @@
 
 | HU001 | Registro, Autenticación y Recuperación de Contraseña | Responsable |
 |-------|------------------|-------------|
-| Elemento | Descripción |  |
+| Elemento | Descripción | Lydia Sierra |
 | Usuario | Como usuario quiero registrarme, iniciar sesión y recuperar mi contraseña para acceder al sistema de forma segura. | |
 | Criterios de Aceptación | - Registro con validación de datos y roles<br> - Inicio de sesión con redirección según rol<br> - Recuperación de contraseña vía correo<br> - Mensajes de error claros y sesión persistente | |
 | Prototipo |-Encabezado:Pantalla de inicio de sesión con campos de usuario, contraseña e imagen institucional.<br>-Descripción general: Acceso seguro al sistema mediante validación de credenciales y recuperación por correo.<br>-Servicios y funcionalidades: Registro, inicio de sesión, recuperación de contraseña, redirección por rol.<br>-Información visual: Formulario con íconos, mensajes de validación y diseño responsive.<br>-Calificaciones y opiniones: No aplica.<br>-Información de contacto: Soporte técnico vía correo institucional.<br>-Botón de acción:Iniciar sesión y ¿Olvidaste tu contraseña?. |
@@ -22,7 +22,7 @@
 
 | HU002 | Gestión de Usuarios y Roles | Responsable |
 |-------|-------------------------------|-------------|
-| Elemento | Descripción |  |
+| Elemento | Descripción | Julio Alexis Hoyos |
 | Usuario | Como administrador quiero crear, editar, eliminar y asignar roles a los usuarios para controlar el acceso y responsabilidades en el sistema. | |
 | Criterios de Aceptación | - CRUD de usuarios con roles: Usuario, Instructor, Aprendiz, roles Especiales (Ventanilla Única, Tesorería, etc.), Administrador<br> - Asignación de permisos y validación de acceso<br> - Historial de cambios<br> - Filtros de búsqueda y barra de búsqueda universal<br> - Activación/desactivación de usuarios <br> - Exportación de listado en Excel  <br>- Eliminación de usuarios o fichas. | |
 | Prototipo | -Encabezado: Panel de administración con tabla de usuarios y menú de acciones.<br>-Descripción general: Control de acceso mediante creación, edición y asignación de roles.<br>-Servicios y funcionalidades: CRUD de usuarios, filtros, historial de cambios, buscador universal.<br>-Información visual: Tabla editable, formulario lateral, íconos de rol y filtros dinámicos.<br>-Calificaciones y opiniones: No aplica.<br>-Información de contacto: Administrador del sistema.<br>-Botón de acción: Crear usuario y Asignar rol.| 
@@ -41,7 +41,7 @@
 
 | HU003 | Gestión de Fichas e Instructores | Responsable |
 |-------|----------------------------------|-------------|
-| Elemento | Descripción | |
+| Elemento | Descripción | Sebastian Castellanos / Juan Manuel Velez |
 | Usuario | Como administrador quiero crear, editar y eliminar fichas, y asignar instructores para organizar el sistema de formación por grupos. | |
 | Criterios de Aceptación | - CRUD completo de fichas con validación<br> - Asignación de uno o más instructores por ficha<br> - Visualización de aprendices por ficha<br> - Eliminación solo si no hay datos asociados<br> - Filtros y buscador universal | |
 | Prototipo |-Encabezado: Vista de fichas con código, nombre y estado.<br>-Descripción general: Organización de grupos de formación y asignación de instructores.<br>-Servicios y funcionalidades: CRUD de fichas, asignación de instructores, visualización de aprendices.<br>-Información visual: Tabla con filtros, formulario emergente, selector de instructores.<br>-Calificaciones y opiniones: No aplica.<br>-Información de contacto: Coordinador académico.<br>-Botón de acción: Crear ficha y Asignar instructor. |
@@ -60,7 +60,7 @@
 
 | HU004 | Gestión de Dependencias Series y Subseries Documentales| Responsable |
 |-------|--------------------------------------|-------------|
-| Elemento | Descripción |  |
+| Elemento | Descripción | Julio Alexis Hoyos / Juan Manuel Velez |
 | Usuario | Como administrador o instructor quiero crear, editar y eliminar dependencias (Series y Subseries Documentales) para clasificar documentos según normativa archivística. | |
 | Criterios de Aceptación | - CRUD completo de dependencias y  subseries con jerarquía múltiple<br> - Validación de códigos únicos por serie<br> - Visualización jerárquica tipo árbol<br>  - Asignación de un aprendiz por dependencia<br> - Modificación del nombre de la dependencia<br> - Eliminación solo si la dependencia está vacía<br> - Validación de permisos según rol | |
 | Prototipo | -Encabezado: Panel de dependencias con nombre, responsable e ícono de estado.<br>-Descripción general: Estructura organizacional editable.<br>-Servicios y funcionalidades: CRUD de dependencias, asignación de aprendiz responsable.<br>-Información visual: Tabla con filtros, formulario de edición, validaciones de estado.<br>-Calificaciones y opiniones: No aplica.<br>-Información de contacto: Administrador o instructor.<br>-Botón de acción: Crear dependencia.<br> Interfaz de configuración de series con árbol jerárquico|
@@ -79,7 +79,7 @@
 
 | HU005 | Estructura Jerárquica de carpetas| Responsable |
 |-------|-------------------------------|-------------|
-| Elemento | Descripción |  |
+| Elemento | Descripción | Julio Alexis Hoyos |
 | Usuario | Como instructor o administrador quiero crear carpetas, secciones, series y subseries para organizar los documentos de forma jerárquica y conforme a la normativa aplicable. | |
 | Criterios de Aceptación | - CRUD completo de carpetas, series y subseries<br> - Validación de jerarquía y restricciones de eliminación<br> - Estructura inicial editable por cada ficha<br> - Visualización clara de la jerarquía documental | |
 | Prototipo | -Encabezado: Explorador documental con árbol de carpetas y series.<br>-Descripción general: Organización jerárquica de documentos conforme a normativa.<br>-Servicios y funcionalidades: CRUD de carpetas, series y subseries, validación de jerarquía.<br>-Información visual: Árbol interactivo, drag & drop, panel de configuración.<br>-Calificaciones y opiniones: No aplica.<br>-Información de contacto: Responsable documental.<br>-Botón de acción: Crear serie documenta. |
@@ -98,7 +98,7 @@
 
 | HU006 | Carga y Clasificación de Documentos | Responsable |
 |-------|----------------------------------------|-------------|
-| Elemento | Descripción |  |
+| Elemento | Descripción | Julio Alexis Hoyos / Luisa Coy |
 | Usuario | Como aprendiz, instructor o dependencia quiero cargar documentos PDF con validación automática para garantizar trazabilidad y preservación digital. | |
 | Criterios de Aceptación | - Subida de archivos en formatos PDF<br> - Validación de duplicados mediante hash<br> - Conversión automática a PDF/A<br> - Registro de metadatos completos (usuario, fecha, dependencia, serie/subserie)<br> - Organización en la TRD (Tabla de Retención Documental)<br> - Exportación de TRD en Excel<br>  - Validación de plazo de entrega | |
 | Prototipo |-Encabezado: Interfaz de carga con barra de progreso y campos de metadatos.<br>-Descripción general: Subida y clasificación de documentos con trazabilidad.<br>-Servicios y funcionalidades: Validación de duplicados, conversión a PDF/A, organización en TRD.<br>-Información visual: Drag & drop, formulario de metadatos, vista previa.<br>-Calificaciones y opiniones: No aplica.<br>-Información de contacto: Dependencia responsable.<br>-Botón de acción: Subir documento. |
@@ -117,7 +117,7 @@
 
 | HU007 | Gestión de Plazos y Generación de Actas | Responsable |
 |-------|------------------------|-------------|
-| Elemento | Descripción |  |
+| Elemento | Descripción | Juan Manuel Rios / Lydia Sierra |
 | Usuario | Como administrador, instructor o dependencia quiero establecer plazos de respuesta y generar actas para garantizar el cumplimiento normativo y la trazabilidad de las PQRS. | |
 | Criterios de Aceptación | - Establecer plazos de respuesta<br> - Modificar plazos según necesidad<br> - Visualización de plazos con códigos de color  (verde: vigente, amarillo: próximo, rojo: vencido)<br> - Generación de actas en formato PDF<br> - Exportación de TRD en Excel<br> - Validación de plazos antes de archivar PQRS <br> - Bloqueo automático al vencer plazo | |
 | Prototipo | -Encabezado: Panel de plazos con códigos de color y formulario de acta.<br>-Descripción general: Control de tiempos de respuesta y generación de actas normativas.<br>-Servicios y funcionalidades: Establecer/modificar plazos, generar actas PDF, exportar TRD.<br>-Información visual: Dropdown de plazos, formulario HTML, visor de actas.<br>-Calificaciones y opiniones: No aplica.<br>-Información de contacto: Instructor o dependencia.<br>-Botón de acción: Generar acta.|
@@ -136,7 +136,7 @@
 
 | HU008 | Gestión de PQRS | Responsable |
 |-------|-----------------------------------|-------------|
-| Elemento | Descripción |  |
+| Elemento | Descripción | Luisa Coy |
 | Usuario | Como dependencia o ventanilla única quiero aceptar, rechazar, clasificar y filtrar PQRS para gestionar solicitudes conforme a normativa. | |
 | Criterios de Aceptación | - Recepción de PQRS en la bandeja de entrada (Inbox)<br> - Estados de PQRS: No leído, Leído, Archivado<br> - CRUD de PQRS desde formulario (crear, actualizar estado, archivar)<br> - Contestación de PQRS vía correo electrónico con adjuntos<br> - Asignación de PQRS a dependencias desde ventanilla única<br> - Devolución de PQRS a ventanilla única en caso de asignación incorrecta<br> - Filtros por estado, dependencia y fecha<br> - Invitado puede crear PQRS y consultar estado<br> - Aprendiz puede visualizar PQRS de su dependencia y solicitar revisión<br> - Instructor puede modificar estado de PQRS y establecer plazos de respuesta | |
 | Prototipo |-Encabezado: Bandeja de entrada de PQRS con tarjetas informativas.<br>-Descripción general: Recepción, clasificación y respuesta a solicitudes ciudadanas.<br>-Servicios y funcionalidades: CRUD de PQRS, filtros, asignación, contestación por correo.<br>-Información visual: Tarjetas, vista detallada, adjuntos, campo de respuesta.<br>-Calificaciones y opiniones: No aplica.<br>-Información de contacto: Ventanilla única o dependencia.<br>-Botón de acción: Responder PQRS. |
@@ -155,7 +155,7 @@
 
 | HU09 | Búsqueda y Descarga de Documentos | Responsable |
 |-------|-------------------------------|-------------|
-| Elemento | Descripción |  |
+| Elemento | Descripción | Julios Alexis Hoyos |
 | Usuario | Como usuario o dependencia quiero buscar documentos con múltiples filtros para localizar información  y descargar documentos para acceder rápidamente a la información. | |
 | Criterios de Aceptación | - Búsqueda simple y avanzada<br> - Filtros personalizados aplicados a carpetas, actas y documentos<br> - Descarga individual de archivos<br> - Descarga múltiple mediante selección ctrl+click<br> - Descarga masiva de carpetas enteras en formato ZIP<br> - Visualización en visor PDF con metadatos | |
 | Prototipo |-Encabezado: Buscador universal con visor PDF y gestor de descargas.<br>-Descripción general: Acceso rápido a documentos mediante búsqueda y filtros.<br>-Servicios y funcionalidades: Descarga individual, múltiple y masiva, filtros avanzados.<br>-Información visual: Visor PDF, menú contextual.<br>-Calificaciones y opiniones: No aplica.<br>-Información de contacto: Soporte documental.<br>-Botón de acción: Descargar documentos. |
@@ -174,7 +174,7 @@
 
 | HU010 | Eliminación y Restauración de Documentos | Responsable |
 |-------|------------------------|-------------|
-| Elemento | Descripción |  |
+| Elemento | Descripción | Julios Alexis Hoyos |
 | Usuario | Como administrador y instructor quiero eliminar y restaurar documentos para mantener el orden documental sin pérdida de trazabilidad. | |
 | Criterios de Aceptación | - Envío de documentos a papelera con acta de eliminación<br> - Restauración con metadatos originales y acta<br> - Visualización de papelera con filtros<br> - Desarchivar comunicaciones y devolverlas a la inbox en caso de error | |
 | Prototipo | -Encabezado: Vista de papelera con tabla, filtros, y opciones de restauración.<br>-Descripción general: Gestión de documentos eliminados con trazabilidad.<br>-Información visual: Tabla con filtros, menú contextual, modal de confirmación..<br>-Botón de acción: Restaurar documento. |
@@ -193,7 +193,7 @@
 
 | HU011 | Notificaciones y Automatismos | Responsable |
 |-------|------------------------|-------------|
-| Elemento | Descripción |  |
+| Elemento | Descripción | Julios Alexis Hoyos / Juan Manuel Rios / Johan Alexis Rendon |
 | Usuario | Como administrador quiero crear, editar y eliminar fichas, asignar instructores para organizar el sistema de formación por grupos y recibir notificaciones de eventos importantes para estar informado de plazos y acciones. | |
 | Criterios de Aceptación | - CRUD completo de fichas con validación<br> - Asignación de instructores a las fichas<br> - Visualización de aprendices por ficha<br> - Eliminación solo si no hay datos asociados<br> - Filtros y buscador universal <br> Notificaciones de plazos próximos a vencer <br>- Notificación de carga exitosa de documentos <br>- Notificación de generación de actas <br>- Notificación de asignación de permisos o roles| |
 | Prototipo |-Encabezado: Panel de automatismos Icono de campana con reglas y disparadores.<br>-Descripción general: Automatización de tareas y envío de notificaciones.<br>-Servicios y funcionalidades: Configuración de reglas, envío automático de correos, alertas.<br>-Información visual: Tabla de reglas, formulario de configuración, historial de notificaciones.<br>-Calificaciones y opiniones: No aplica.<br>-Información de contacto: Administrador.<br>-Botón de acción: Crear automatismo.|
@@ -212,7 +212,7 @@
 
 | HU012 | Generación Automática de Actas y Radicados | Responsable |
 |-------|------------------------|-------------|
-| Elemento | Descripción |  |
+| Elemento | Descripción | Luisa Coy / Juan Manuel Rios / Lydia Sierra |
 | Usuario | Como Sistema quiero generar automáticamente actas con radicados únicos para mantener evidencia legal de eventos importantes. | |
 | Criterios de Aceptación | - Generación de acta al vencer plazo con listado consolidado de documentos <br> - Generación de acta al eliminar documento<br> - Asignación de radicado único correlativo<br> - Inclusión de metadatos: fecha/hora, ID documento, nombre, número de páginas, código de ley<br> - Conversión automática de acta a PDF<br> - Almacenamiento permanente de actas<br> - Envío automático por email a responsables | |
 | Prototipo |- Plantilla de acta en PDF con encabezado institucional, tabla de documentos, radicado y firma digital|
@@ -231,7 +231,7 @@
 
 | HU013 | Descarga de Documentos | Responsable |
 |-------|------------------------|-------------|
-| Elemento | Descripción |  |
+| Elemento | Descripción | Julio Alexis Hoyos |
 | Usuario | Como Usuario con permisos quiero descargar documentos individual o masivamente para acceder a archivos offline. | |
 | Criterios de Aceptación | - Descarga individual en formato PDF/A <br> - Selección múltiple con checkbox o Ctrl+Click <br> - Descarga de carpetas completas en ZIP <br> - Mantenimiento de estructura de carpetas en ZIP  | |
 | Prototipo |- Menú contextual con opciones de descarga, selector múltiple y barra de progreso para generación de ZIP|
