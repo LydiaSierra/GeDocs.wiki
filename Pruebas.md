@@ -1,16 +1,38 @@
 # Tipos de pruebas realizadas y herramientas usadas
 
-- Pruebas Funcionales de Caja Negra.
+-  Pruebas Funcionales de Caja Negra — Funcionales (P-01 - P-12)
 
-- Pruebas Unitarias de Caja Blanca.
+   - Carga de archivos
+   - Integración PQRs
+   - Consultas
+   - UX / interfaz
+
+- Pruebas Unitarias de Caja Blanca — Backend (PU-01 - PU-48)
+
+  - Controladores
+  - Validaciones
+  - Roles
+  - Generación PDF
+  - Índice electrónico
+  - Seguridad
+
+- Pruebas Unitarias de Caja Blanca — Frontend (PF-01 - PF-14)
+
+  - Formularios
+  - Renderizado UI
+  - Estados visuales
+  - Restricciones por rol
+  - Componentes compartidos
 
 # Plan de Pruebas - Gestión Documental (GeDocs)
+
+
 
 Este plan detalla las pruebas necesarias para validar las funcionalidades de radicación consecutiva, generación de hashes SHA256 y visualización de metadatos en el sistema GeDocs.
 
 ---
 
-# Pruebas de Caja Negra
+# Pruebas de Caja Negra — Funcionales
 
 ## 1. Módulo de Carga de Archivos (Explorer)
 
@@ -50,7 +72,7 @@ Este plan detalla las pruebas necesarias para validar las funcionalidades de rad
  **P-11** | Estado "Subiendo..." | 1. Realizar una subida.<br>2. Cerrar el modal.<br>3. Intentar subir otra vez. | El botón "Subir" debe volver a estar habilitado y no quedarse pegado en "Subiendo...". 
  **P-12** | Scroll de Tablas | 1. Cargar una ficha con >20 archivos. | El encabezado de la tabla de índice electrónico debe quedarse pegado al hacer scroll (Sticky header). 
 
-# Pruebas de Caja Blanca
+# Pruebas de Caja Blanca — Backend
 
 ## 1- Usuario Administrador (Admin)
 
@@ -196,8 +218,40 @@ PU-28 | Notificación a instructor | mismo payload | Instructor recibe notificac
  PU-48 | Listar usuarios por rol | Permisos respetados. 
 
 
+# Pruebas de Caja Blanca — Frontend
 
+## 1- Autenticación
 
+ID | Caso de Prueba | Resultado Esperado
+-- | -- | --
+PF-01 | Render formulario login | Campos visibles
+PF-02 | Validación campos vacíos | Mensajes de error
+PF-03 | Login exitoso | Solicitud POST enviada
+PF-04 | Login inválido | Mensaje error mostrado
 
+## 2- Dashboard
+
+ID | Caso de Prueba | Resultado Esperado
+-- | -- | --
+PF-05 | Render dashboard | Componentes cargados
+PF-06 | Carga de datos | Información visible
+PF-07 | Restricción por rol | Menús ocultos
+
+## 3- Explorer
+
+ID | Caso de Prueba | Resultado Esperado
+-- | -- | --
+PF-08 | Navegar carpetas | Vista actualizada
+PF-09 | Subida archivo UI | Estado “Subiendo…” visible
+PF-10 | Mostrar hash | Hash renderizado correctamente
+PF-11 | Empty state | Mensaje centrado
+
+## 4- Componentes Compartidos
+
+ID | Caso de Prueba | Resultado Esperado
+-- | -- | --
+PF-12 | Notificaciones | Lista renderizada
+PF-13 | Índice electrónico | Tabla visible
+PF-14 | Formularios | Validaciones activas
 
 
