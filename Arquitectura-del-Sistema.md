@@ -10,7 +10,7 @@
 <img width="1052" height="445" alt="image" src="https://github.com/user-attachments/assets/4765572e-d63e-45b2-82e7-51fd5345f061" />
 
 ## Diagrama de despliegue
-<img width="991" height="824" alt="Diagrama de implementación drawio" src="https://github.com/user-attachments/assets/567af558-cdd1-4ed8-84da-5205f250a62b" />
+<img width="1233" height="755" alt="diagrama_de_despliegue-Página-1 drawio" src="https://github.com/user-attachments/assets/f55a8267-6e75-408f-8374-1fe9dbc1fd18" />
 
 
 ## Diagrama de clases 
