@@ -4,11 +4,10 @@
 ![base de datos](https://github.com/user-attachments/assets/fcd167eb-62ea-4a7a-bc58-2d93335a6393)
 
 ## Diagrama funcional 
-<img width="791" height="441" alt="Diagrama funcional drawio" src="https://github.com/user-attachments/assets/ddea8e73-32fd-48bf-8372-dcb7abb036e3" />
+<img width="1093" height="807" alt="image" src="https://github.com/user-attachments/assets/8dbf7cba-ca1a-4a62-9cce-ba25b7d5cc0a" />
 
 ## Diagrama de componentes 
-<img width="741" height="281" alt="Diagrama de componentes drawio" src="https://github.com/user-attachments/assets/9badb810-a7a7-4296-ba4d-bcf3dd960d62" />
-
+<img width="1052" height="445" alt="image" src="https://github.com/user-attachments/assets/4765572e-d63e-45b2-82e7-51fd5345f061" />
 
 ## Diagrama de despliegue
 <img width="991" height="824" alt="Diagrama de implementación drawio" src="https://github.com/user-attachments/assets/567af558-cdd1-4ed8-84da-5205f250a62b" />
