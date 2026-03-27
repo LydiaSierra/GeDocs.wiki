@@ -196,7 +196,7 @@
 | Elemento | Descripción | Julios Alexis Hoyos / Juan Manuel Rios / Johan Alexis Rendon |
 | Usuario | Como administrador quiero crear, editar y eliminar fichas, asignar instructores para organizar el sistema de formación por grupos y recibir notificaciones de eventos importantes para estar informado de plazos y acciones. | |
 | Criterios de Aceptación | - CRUD completo de fichas con validación<br> - Asignación de instructores a las fichas<br> - Visualización de aprendices por ficha<br> - Eliminación solo si no hay datos asociados<br> - Filtros y buscador universal <br> Notificaciones de plazos próximos a vencer <br>- Notificación de carga exitosa de documentos <br>- Notificación de generación de actas <br>- Notificación de asignación de permisos o roles| |
-| Prototipo |<img width="1916" height="579" alt="Captura de pantalla 2026-03-27 045915" src="https://github.com/user-attachments/assets/45a23969-78e8-423a-8374-63d1b98a149c" /> |
+| Prototipo |<img width="1916" height="379" alt="Captura de pantalla 2026-03-27 045915" src="https://github.com/user-attachments/assets/45a23969-78e8-423a-8374-63d1b98a149c" /> |
 | Notas Técnicas | - CRUD con soft-delete para fichas<br> - Centro de notificaciones con historial completo<br> - Asignación de instructores mediante API protegida<br>- Configuración por usuario: activar/desactivar email, frecuencia<br>  - Validación de roles: solo administradores pueden crear y asignar<br> - Visualización completa de datos por ficha (nombre, código, dependencia, aprendices)<br> - Search bar universal con filtros aplicados a la sección de fichas<br> - Instructores aceptados por el administrador pueden gestionar aprendices en sus fichas | |
 | Criterio | Revisión | |
 | Independiente | Funciona sin depender de otros módulos | |
@@ -215,7 +215,7 @@
 | Elemento | Descripción | Luisa Coy / Juan Manuel Rios / Lydia Sierra |
 | Usuario | Como Sistema quiero generar automáticamente actas con radicados únicos para mantener evidencia legal de eventos importantes. | |
 | Criterios de Aceptación | - Generación de acta al vencer plazo con listado consolidado de documentos <br> - Generación de acta al eliminar documento<br> - Asignación de radicado único correlativo<br> - Inclusión de metadatos: fecha/hora, ID documento, nombre, número de páginas, código de ley<br> - Conversión automática de acta a PDF<br> - Almacenamiento permanente de actas<br> - Envío automático por email a responsables | |
-| Prototipo | <img width="308" height="436" alt="Captura de pantalla 2026-03-25 132856" src="https://github.com/user-attachments/assets/3ceeeb29-6936-47a5-97d0-59b26e84ca42" /> | 
+| Prototipo | <img width="208" height="436" alt="Captura de pantalla 2026-03-25 132856" src="https://github.com/user-attachments/assets/3ceeeb29-6936-47a5-97d0-59b26e84ca42" /> | 
 | Notas Técnicas |- Plantillas HTML editables para actas<br> - Numeración correlativa con bloqueo de transacción en base de datos<br> - Almacenamiento en repositorio específico de actas separado <br> - Conversión a PDF con librería específica <br> - Envío de email con adjunto  <br> - Actas inmutables una vez generadas  | |
 | Criterio | Revisión | |
 | Independiente | Funciona automáticamente sin intervención manual | |
