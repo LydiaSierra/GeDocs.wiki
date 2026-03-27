@@ -10,7 +10,7 @@
 <img width="741" height="281" alt="Diagrama de componentes drawio" src="https://github.com/user-attachments/assets/9badb810-a7a7-4296-ba4d-bcf3dd960d62" />
 
 
-## Diagrama de implementación
+## Diagrama de despliegue
 <img width="991" height="824" alt="Diagrama de implementación drawio" src="https://github.com/user-attachments/assets/567af558-cdd1-4ed8-84da-5205f250a62b" />
 
 
