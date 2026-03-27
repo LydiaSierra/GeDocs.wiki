@@ -1,6 +1,5 @@
 # Equipo de desarrollo 
 
-# GRUPO 1
 |Nombre                       |Rol                    |
 |-----------------------------|-----------------------|  
 |Genesis Elizabeth Navas Lara |Documentación          |
