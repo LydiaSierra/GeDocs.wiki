@@ -13,8 +13,10 @@
 <img width="1233" height="755" alt="diagrama_de_despliegue-Página-1 drawio" src="https://github.com/user-attachments/assets/f55a8267-6e75-408f-8374-1fe9dbc1fd18" />
 
 
-## Diagrama de clases 
-<img width="891" height="574" alt="Diagrama de clases drawio" src="https://github.com/user-attachments/assets/ca28f72f-c95f-45d7-a35b-ecfafa8201f5" />
+## Diagrama de c
+<img width="1288" height="1203" alt="diagrama_de_clases-Página-2 drawio" src="https://github.com/user-attachments/assets/10da495f-2499-4f1a-904a-094c79bd1193" />
+lases 
+
 
 
 ## Diagrama de navegación 
