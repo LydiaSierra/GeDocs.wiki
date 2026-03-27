@@ -6,7 +6,7 @@
 | Elemento | Descripción | Lydia Sierra |
 | Usuario | Como usuario quiero registrarme, iniciar sesión y recuperar mi contraseña para acceder al sistema de forma segura. | |
 | Criterios de Aceptación | - Registro con validación de datos y roles<br> - Inicio de sesión con redirección según rol<br> - Recuperación de contraseña vía correo<br> - Mensajes de error claros y sesión persistente | |
-| Prototipo | <img width="1500" height="503" alt="Captura de pantalla 2026-03-26 163537" src="https://github.com/user-attachments/assets/fd1f679e-5827-4cae-8d22-cd4a37a801cb" /> |
+| Prototipo | <img width="1000" height="503" alt="Captura de pantalla 2026-03-26 163537" src="https://github.com/user-attachments/assets/fd1f679e-5827-4cae-8d22-cd4a37a801cb" /> |
 | Notas Técnicas | - Campos obligatorios: tipo de documento, número, nombre, email, rol, dependencia, contraseña<br> - Validación de campos vacíos, correos repetidos y contraseñas inseguras<br> - Redirección automática según rol (Aprendiz, Instructor, Admin, Ventanilla Única)<br> - Recuperación de contraseña con token enviado por correo<br> - Integración con Laravel Breeze para autenticación<br> - Interfaz responsive para dispositivos móviles | |
 | Criterio | Revisión | |
 | Independiente | Funciona sin depender de otros módulos | |
