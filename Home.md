@@ -1,1 +1,1 @@
-¡Bienvenidos a la wiki del Proyecto formativo Gestión Documental!
+Welcome to the Documentation Management Training Project wiki!
