@@ -1,17 +1,16 @@
-## 1. Clonar el repositorio
+## 1. Clone the Repository
 ```
 git clone https://github.com/LydiaSierra/GeDocs.git
 cd GecDosc
 ```
-## 2. Instalar dependencias backend
+## 2. Install Backend Dependencies
 
 composer install
 
-## 3. Instalar dependencias frontend
-
+## 3. Install Frontend Dependencies
 npm install
 
-## 4. Instalar paquetes backend
+## 4. Install Backend Packages
 ```
 composer require spatie/laravel-permission
 ```
@@ -26,9 +25,9 @@ composer require barryvdh/laravel-dompdf
 php artisan vendor:publish --provider="Barryvdh\DomPDF\ServiceProvider"
 ```
 
-# Configuración del entorno
+# Environment Configuration
 
-## 1. Variables de entorno
+## 1. Environment Variables
 
 cp .env.example .env
 
@@ -36,11 +35,11 @@ Cree el archivo .env en la raiz del proyecto.
 
 Copie todo del .env.example y peguelo en el .env creado
 
-## 2. Generar clave de la aplicación
+## 2. Generate Application Key
 
 php artisan key:generate
 
-## 3. Migraciones y seeders
+## 3. Migrations and Seeders
 ```
 php artisan migrate
 ```
@@ -48,15 +47,15 @@ php artisan migrate
 php artisan db:seed
 ```
 
-## 4. Enlace de almacenamiento
+## 4. Storage Link
 ```
 php artisan storage:link
 ```
 
-# Ejecución del proyecto
+# Project Execution
 
 ```
 composer run dev
 ```
-Aplicación disponible en:
+Application Available at:
 http://localhost:8000
