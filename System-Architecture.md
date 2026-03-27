@@ -3,7 +3,7 @@
 ![base de datos](https://github.com/user-attachments/assets/fcd167eb-62ea-4a7a-bc58-2d93335a6393)
 
 ## Functional diagram
-<img width="1093" height="807" alt="Captura de pantalla 2026-03-27 024444" src="https://github.com/user-attachments/assets/cd8bde34-a572-4999-abd1-1e242cdfba2c" />
+<img width="919" height="718" alt="Captura de pantalla 2026-03-27 033541" src="https://github.com/user-attachments/assets/a53a9b5e-3a8e-4bf2-aa86-52979ee2e9ee" />
 
 ## Component diagram
 <img width="1052" height="445" alt="image" src="https://github.com/user-attachments/assets/4765572e-d63e-45b2-82e7-51fd5345f061" />
