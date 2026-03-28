@@ -1,80 +1,79 @@
-# Backlog de arquitectura.
+# Architecture Backlog.
 
-### Base de Datos (MySQL)
-- [x] Definir modelo entidad-relación completo. 
-    
-![base de datos](https://github.com/user-attachments/assets/31dffca7-c6cb-4f75-aa6c-5dafd6695d5d)
+### Database (MySQL)
+- [x] Define complete entity-relationship model. 
+   
+![database](https://github.com/user-attachments/assets/31dffca7-c6cb-4f75-aa6c-5dafd6695d5d)
 
-### Servicios Externos
+### External Services
 
-- [x] Integrar servicio de notificaciones externas (correo).   
+- [x] Integrate external notification service (email).   
 
-<img width="308" height="636" alt="Captura de pantalla 2026-03-25 132856" src="https://github.com/user-attachments/assets/e6491f0b-8ddc-47c9-8e77-a6c17c6094eb" />
+<img width="308" height="636" alt="Screenshot 2026-03-25 132856" src="https://github.com/user-attachments/assets/e6491f0b-8ddc-47c9-8e77-a6c17c6094eb" />
 
-### Documentación
+### Documentation
 
-- [X] Crear diagramas de componentes.
+- [X] Create component diagrams.
 
- <img width="741" height="281" alt="Diagrama de componentes drawio" src="https://github.com/user-attachments/assets/9badb810-a7a7-4296-ba4d-bcf3dd960d62" /> 
+ <img width="741" height="281" alt="Component diagram drawio" src="https://github.com/user-attachments/assets/9badb810-a7a7-4296-ba4d-bcf3dd960d62" /> 
 
-- [X] Redactar glosario de términos técnicos.  
+- [X] Write glossary of technical terms.  
 
-<img width="611" height="595" alt="Captura de pantalla 2026-03-25 132118" src="https://github.com/user-attachments/assets/29e0f939-c2be-4eda-a1c4-1cc2128e3464" />
-
-
-# Historias implementadas.
-
-### Autenticación y seguridad
-- **HU001**: Registro, autenticación y recuperación de contraseña  
-  Estado: Implementada 
-
-### Gestión de usuarios y organización
-- **HU002**: Gestión de usuarios y roles  
-  Estado: Implementada 
-- **HU003**: Gestión de fichas e instructores  
-  Estado: Implementada 
-- **HU004**: Gestión de dependencias  
-  Estado: Implementada 
-
-### Documentos y estructura
-- **HU005**: Estructura jerárquica de carpetas y series  
-  Estado: Implementada 
-- **HU006**: Carga y clasificación de documentos  
-  Estado: Implementada 
-
-### Normativa y trazabilidad
-- **HU007**: Gestión de plazos y generación de actas  
-  Estado: Implementada 
-- **HU008**: Gestión de PQRS  
-  Estado: Implementada 
-
-### Acceso y control documental
-- **HU009**: Búsqueda y descarga de documentos  
-  Estado: Implementada 
-- **HU010**: Eliminación y restauración de documentos  
-  Estado: Implementada 
-
-### Automatización y comunicaciones
-- **HU011**: Notificaciones y automatismos  
-  Estado: Implementada 
-- **HU012**: Gestión de comunicaciones archivadas  
-  Estado: Implementada 
+<img width="611" height="595" alt="Screenshot 2026-03-25 132118" src="https://github.com/user-attachments/assets/29e0f939-c2be-4eda-a1c4-1cc2128e3464" />
 
 
-# Impacto de la seguridad/rendimiento/disponibilidad.
+# Implemented Stories.
+
+### Authentication and Security
+- **HU001**: Registration, Authentication, and Password Recovery  
+  Status: Implemented 
+
+### User and Organization Management
+- **HU002**: User and Role Management  
+  Status: Implemented 
+- **HU003**: Groups and Instructors Management  
+  Status: Implemented 
+- **HU004**: Dependency Management  
+  Status: Implemented 
+
+### Documents and Structure
+- **HU005**: Hierarchical Folder and Series Structure  
+  Status: Implemented 
+- **HU006**: Document Upload and Classification  
+  Status: Implemented 
+
+### Regulation and Traceability
+- **HU007**: Deadline Management and Act Generation  
+  Status: Implemented 
+- **HU008**: PQRS Management  
+  Status: Implemented 
+
+### Document Access and Control
+- **HU009**: Document Search and Download  
+  Status: Implemented 
+- **HU010**: Document Deletion and Restoration  
+  Status: Implemented 
+
+### Automation and Communications
+- **HU011**: Notifications and Automation  
+  Status: Implemented 
+- **HU012**: Archived Communications Management  
+  Status: Implemented 
 
 
-| Historia | Módulo / Funcionalidad                  | Impacto en Seguridad  | Impacto en Rendimiento  | Impacto en Disponibilidad |
+# Impact on Security/Performance/Availability.
+
+| Story | Module / Functionality                  | Security Impact  | Performance Impact  | Availability Impact |
 |----------|-----------------------------------------|-------------------------|---------------------------|------------------------------|
-| HU001    | Registro, Autenticación y Recuperación  | Control de acceso, validación de credenciales, recuperación segura | Sesiones persistentes optimizadas | Alta disponibilidad del login y recuperación |
-| HU002    | Gestión de Usuarios y Roles             | Roles y permisos, trazabilidad de cambios | CRUD eficiente con filtros | Dashboard accesible siempre |
-| HU003    | Gestión de Fichas e Instructores        | Validación de roles en asignación | CRUD con soft-delete optimizado | Gestión continua de fichas |
-| HU004    | Gestión de Dependencias                 | Permisos según rol, validación de eliminación | CRUD rápido con filtros | Estructura organizacional disponible |
-| HU005    | Estructura Jerárquica de Carpetas/Series| Validación normativa y jerarquía | Árbol de carpetas eficiente | Organización documental estable |
-| HU006    | Carga y Clasificación de Documentos     | Validación de duplicados con hash, metadatos seguros | Conversión PDF/A automatizada | Repositorio accesible y confiable |
-| HU007    | Gestión de Plazos y Actas               | Validación obligatoria de plazos | Generación de actas rápida | Cumplimiento normativo garantizado |
-| HU008    | Gestión de PQRS                         | Control de roles y estados | Inbox optimizado, filtros avanzados | PQRS disponible en tiempo real |
-| HU009    | Búsqueda y Descarga de Documentos       | Control de acceso a descargas | Índices en BD para búsquedas rápidas | Descarga masiva estable |
-| HU010    | Eliminación y Restauración de Documentos| Auditoría de acciones, trazabilidad | Papelera eficiente con filtros | Restauración y eliminación disponibles |
-| HU011    | Notificaciones y Automatismos           | Seguridad en envío de alertas | Motor de notificaciones eficiente | Alertas disponibles en todo momento |
-| HU012    | Comunicaciones Archivadas               | Validación de plazos, auditoría | Archivar/desarchivar optimizado | Bandeja de archivados siempre accesible |
+| HU001    | Registration, Authentication, and Recovery  | Access control, credential validation, secure recovery | Optimized persistent sessions | High availability of login and recovery |
+| HU002    | User and Role Management             | Roles and permissions, change traceability | Efficient CRUD with filters | Dashboard always accessible |
+| HU003    | Groups and Instructors Management        | Role validation in assignments | CRUD with optimized soft-delete | Continuous group management |
+| HU004    | Dependency Management                 | Role-based permissions, deletion validation | Fast CRUD with filters | Organizational structure available |
+| HU005    | Hierarchical Folder/Series Structure| Regulatory validation and hierarchy | Efficient folder tree | Stable document organization |
+| HU006    | Document Upload and Classification     | Duplicate validation via hash, secure metadata | Automated PDF/A conversion | Repository accessible and reliable |
+| HU007    | Deadline Management and Acts               | Mandatory deadline validation | Fast act generation | Regulatory compliance guaranteed |
+| HU008    | PQRS Management                         | Role and status control | Optimized inbox, advanced filters | PQRS available in real time |
+| HU009    | Document Search and Download       | Access control on downloads | DB indexes for fast searches | Stable bulk download |
+| HU010    | Document Deletion and Restoration| Action audit, traceability | Efficient trash with filters | Restoration and deletion available |
+| HU011    | Notifications and Automation           | Security in alert delivery | Efficient notification engine | Alerts available at all times |
+| HU012    | Archived Communications               | Deadline validation, audit | Optimized archiving/unarchiving | Archived inbox always accessible |
