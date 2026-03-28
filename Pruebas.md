@@ -1,348 +1,342 @@
-# Tipos de pruebas realizadas y herramientas usadas
+# Types of Tests Performed and Tools Used
 
--  Pruebas Funcionales de Caja Negra — Funcionales (P-01 - P-12)
+- Black Box Functional Tests — Functional (P-01 - P-12)
+  - File uploads
+  - PQRS integration
+  - Queries
+  -  UX / interface
 
-   - Carga de archivos
-   - Integración PQRs
-   - Consultas
-   - UX / interfaz
+- White Box Unit Tests — Backend (PU-01 - PU-48) PEST
 
-- Pruebas Unitarias de Caja Blanca — Backend (PU-01 - PU-48) PEST
-
-  - Controladores
-  - Validaciones
+  - Controllers
+  - Validations
   - Roles
-  - Generación PDF
-  - Índice electrónico
-  - Seguridad
+  - PDF generation
+  - Electronic index
+  - Security
 
-- Pruebas Unitarias de Caja Blanca — Frontend (PF-01 - PF-14) VITE
+- White Box Unit Tests — Frontend (PF-01 - PF-14) VITE
 
-  - Formularios
-  - Renderizado UI
-  - Estados visuales
-  - Restricciones por rol
-  - Componentes compartidos
+  - Forms
+  - UI rendering
+  - Visual states
+  - Role-based restrictions
+  - Shared components
 
-# Plan de Pruebas - Gestión Documental (GeDocs)
+# Test Plan – Document Management (GeDocs)
 
-
-
-Este plan detalla las pruebas necesarias para validar las funcionalidades de radicación consecutiva, generación de hashes SHA256 y visualización de metadatos en el sistema GeDocs.
+This plan details the tests required to validate the functionalities of sequential registration, SHA256 hash generation, and metadata visualization in the GeDocs system.
 
 ---
 
-# Pruebas de Caja Negra — Funcionales
+# Black Box Tests — Functional
 
-## 1. Módulo de Carga de Archivos (Explorer)
+## 1. File Upload Module (Explorer)
 
- ID | Caso de Prueba | pasos | Resultado Esperado 
+| ID | Test Case | Steps | Expected Result |
 ---|---|---|---
- **P-01** | Subida de un archivo | 1. Ir al Explorador.<br>2. Seleccionar una carpeta.<br>3. Subir un archivo PDF. | El archivo se sube correctamente. El botón "Subiendo..." se desbloquea tras finalizar. 
- **P-02** | Generación de Consecutivo | 1. Subir un archivo en una ficha.<br>2. Observar el código `file_code`. | El código debe ser `001` (o el siguiente al último archivo existente). 
- **P-03** | Generación de Hash | 1. Subir un archivo.<br>2. Verificar el campo "Hash". | Debe mostrarse un hash SHA256 (truncado en la UI) y completo al pasar el ratón. 
- **P-04** | Formato de Nombre | 1. Subir un archivo `documento.pdf`. | El nombre en el explorador debe ser similar a `2026-Ex-001-008-a1b2c3d4e5-documento`. 
+P-01 | File Upload | 1. Go to the Explorer.<br>2. Select a folder.<br>3. Upload a PDF file. | The file uploads correctly. The "Uploading..." button is unlocked once the process finishes.
+P-02 | Sequential Generation | 1. Upload a file in a training group.<br>2. Observe the file_code. | The code must be 001 (or the next one after the last existing file).
+P-03 | Hash Generation | 1. Upload a file.<br>2. Verify the "Hash" field. | A SHA256 hash must be displayed (truncated in the UI) and fully visible when hovering the mouse.
+P-04 | Name Format | 1. Upload a file documento.pdf. | The name in the explorer must be similar to 2026-Ex-001-008-a1b2c3d4e5-documento.
 
 ---
 
-## 2. Integración con PQRs
+## 2. Integration with PQR
 
- ID | Caso de Prueba | pasos | Resultado Esperado 
+ ID | Test Case | Steps | Expected Result 
 ---|---|---|---
- **P-05** | Respuesta a PQR con Guardado | 1. Responder a una PQR.<br>2. Marcar carpeta de destino.<br>3. Finalizar respuesta. | Se genera un registro [File](file:///c:/Users/julio/Documents/GitHub/GeDocs/resources/js/Components/ArchiveExplorer/FileExplorer.jsx#10-131) con el código de Radicado de la PQR como `file_code`. 
- **P-06** | Continuidad de Secuencia | 1. Enviar PQR (Radicado `007`).<br>2. Subir un archivo nuevo manualmente. | El archivo nuevo debe obtener el código `008`. 
+ **P-05** | PQR Response with Saving | 1. Respond to a PQR.<br>2. Select destination folder.<br>3. Finish response. | A [File](file:///c:/Users/julio/Documents/GitHub/GeDocs/resources/js/Components/ArchiveExplorer/FileExplorer.jsx#10-131) record is generated with the PQR Registration code as `file_code`. 
+ **P-06** | Sequence Continuity | 1. Submit PQR (Registration `007`).<br>2. Upload a new file manually. | The new file must obtain code `008`. 
 
 ---
 
-## 3. Visualización y Consultas
+## 3. Visualization and Queries
 
- ID | Caso de Prueba | pasos | Resultado Esperado 
+ ID | Test Case | Steps | Expected Result 
 ---|---|---|---
- **P-07** | Vista de Lista (List View) | 1. Cambiar explorador a vista de lista. | Los códigos `file_code` y los hashes `[a1b2c3d4]` deben ser visibles junto al nombre. 
- **P-08** | Índice Electrónico | 1. Ir a la pestaña "Índice Electrónico".<br>2. Seleccionar ficha y año. | La columna "Hash" debe mostrar el valor SHA256 del archivo y no su ruta física. 
- **P-09** | Filtros de Búsqueda | 1. Usar el buscador del explorador. | Los archivos deben ser filtrables por nombre y mostrar correctamente su metadatos de hash. 
+ **P-07** | List View | 1. Change explorer to list view. | The `file_code` codes and the hashes `[a1b2c3d4]` must be visible next to the name. 
+ **P-08** | Electronic Index | 1. Go to the "Electronic Index" tab.<br>2. Select training group and year. | The "Hash" column must display the file's SHA256 value and not its physical path. 
+ **P-09** | Search Filters | 1. Use the explorer search bar. | Files must be filterable by name and correctly display their hash metadata. 
 
 ---
 
-## 4. Pruebas de Interfaz (UX)
+## 4. Interface Tests (UX)
 
- ID | Caso de Prueba | pasos | Resultado Esperado 
+ ID | Test Case | Steps | Expected Result 
 ---|---|---|---
- **P-10** | Centrado Empty State | 1. Entrar en una carpeta vacía. | La imagen y el texto de "No hay archivos" deben estar perfectamente centrados en todas las pantallas. 
- **P-11** | Estado "Subiendo..." | 1. Realizar una subida.<br>2. Cerrar el modal.<br>3. Intentar subir otra vez. | El botón "Subir" debe volver a estar habilitado y no quedarse pegado en "Subiendo...". 
- **P-12** | Scroll de Tablas | 1. Cargar una ficha con >20 archivos. | El encabezado de la tabla de índice electrónico debe quedarse pegado al hacer scroll (Sticky header). 
+ **P-10** | Empty State Centering | 1. Enter an empty folder. | The image and the "No files available" text must be perfectly centered on all screens. 
+ **P-11** | "Uploading..." State | 1. Perform an upload.<br>2. Close the modal.<br>3. Try uploading again. | The "Upload" button must be enabled again and must not remain stuck on "Uploading...". 
+ **P-12** | Table Scroll | 1. Load a training group with >20 files. | The electronic index table header must remain fixed while scrolling (Sticky header). 
 
-# Pruebas de Caja Blanca — Backend
+# White Box Tests — Backend
 
-## 1- Usuario Administrador (Admin)
+## 1- Administrator User (Admin)
 
-### Archivo: ArchiveTest.php
+### File: ArchiveTest.php
 
 
-ID | Caso de Prueba | Datos de Entrada | Resultado Esperado
+ID | Test Case | Input Data | Expected Result
 -- | -- | -- | --
-PU-01 | Listar PQRS archivadas | query param archived=true | El administrador puede listar todas las PQRS archivadas sin restricción.
-PU-02 | Desarchivar PQR | PATCH payload archived=false | La PQR cambia correctamente a estado no archivado.
+PU-01 | List archived PQRS | query param archived=true | The administrator can list all archived PQRS without restriction.
+PU-02 | Unarchive PQR | PATCH payload archived=false | The PQR correctly changes to a non-archived status.
 
 
-### Archivo: DashboardTest.php
+### File: DashboardTest.php
 
-ID | Caso de Prueba | Datos de Entrada | Resultado Esperado
+ID | Test Case | Input Data | Expected Result
 -- | -- | -- | --
-PU-03 | Listar todas las PQRS | GET /api/pqrs | Se muestran todas las PQRS registradas.
-PU-04 | Ver hilo detallado | id de PQR | Se visualiza correctamente el historial completo.
-PU-05 | Responder PQR y generar PDF | payload respuesta + datos PDF | Se finaliza la PQR y se genera el PDF en el explorador.
+PU-03 | List all PQRS | GET /api/pqrs | All registered PQRS are displayed.
+PU-04 | View detailed thread | PQR id | The complete history is displayed correctly.
+PU-05 | Respond to PQR and generate PDF | response payload + PDF data | The PQR is completed and the PDF is generated in the explorer.
 
-### Archivo: DependenceTest.php
+### File: DependenceTest.php
 
-ID | Caso de Prueba | Datos de Entrada | Resultado Esperado
+ID | Test Case | Input Data | Expected Result
 -- | -- | -- | --
-PU-06 | Crear dependencia | name, sheet_number_id, folder_code | Se crea dependencia y carpetas automáticamente.
-PU-07 | Evitar nombre duplicado | name duplicado | El sistema bloquea la creación.
-PU-08 | Actualizar dependencia | nuevo nombre | Se actualiza correctamente.
-PU-09 | Bloquear renombrar Ventanilla Única | nombre restringido | Operación rechazada.
+PU-06 | Create dependence | name, sheet_number_id, folder_code | The dependence and folders are created automatically.
+PU-07 | Prevent duplicate name | duplicate name | The system blocks the creation.
+PU-08 | Update dependence | new name | It updates correctly.
+PU-09 | Block renaming Single Window | restricted name | Operation rejected.
 
-### Archivo: LoginTest.php
+### File: LoginTest.php
 
-ID | Caso de Prueba | Datos de Entrada | Resultado Esperado
+ID | Test Case | Input Data | Expected Result
 -- | -- | -- | --
-PU-10 | Login exitoso | email, password válidos | Acceso concedido.
-PU-11 | Password inválido | credenciales incorrectas | Autenticación rechazada.
-PU-12 | Email inexistente | email inválido | Acceso denegado.
-PU-13 | Campos obligatorios | email/password vacíos | Validación requerida activada.
+PU-10 | Successful login | valid email, password | Access granted.
+PU-11 | Invalid password | incorrect credentials | Authentication rejected.
+PU-12 | Non-existent email | invalid email | Access denied.
+PU-13 | Required fields | empty email/password | Required validation activated.
 
-### Archivo: NotificationsTest.php
+### File: NotificationsTest.php
 
-ID | Caso de Prueba | Datos de Entrada | Resultado Esperado
+ID | Test Case | Input Data | Expected Result
 -- | -- | -- | --
-PU-14 | Filtrar notificaciones | filtro unread/read | Notificaciones filtradas correctamente.
-PU-15 | Actualizar estado usuario | id + estado válido | Estado actualizado.
-PU-16 | Estado inválido | estado incorrecto | Operación rechazada.
+PU-14 | Filter notifications | unread/read filter | Notifications filtered correctly.
+PU-15 | Update user status | id + valid status | Status updated.
+PU-16 | Invalid status | incorrect status | Operation rejected.
 
-### Archivo: SheetModuleTest.php
+### File: SheetModuleTest.php
 
-ID | Caso de Prueba | Datos de Entrada | Resultado Esperado
+ID | Test Case | Input Data | Expected Result
 -- | -- | -- | --
-PU-17 | Bloquear acciones no admin | usuario no admin | Acceso denegado.
-PU-18 | Crear ficha | number | Se crean dependencias automáticamente.
-PU-19 | Evitar ficha duplicada | number duplicado | Creación bloqueada.
-PU-20 | Editar ficha | number, state | Actualización correcta.
+PU-17 | Block non-admin actions | non-admin user | Access denied.
+PU-18 | Create training group | number | Dependences are created automatically.
+PU-19 | Prevent duplicate training group | duplicate number | Creation blocked.
+PU-20 | Edit training group | number, state | Correct update.
 
-### Archivo: UserProfileTest.php
+### File: UserProfileTest.php
 
-ID | Caso de Prueba | Datos de Entrada | Resultado Esperado
+ID | Test Case | Input Data | Expected Result
 -- | -- | -- | --
-PU-21 | Actualizar perfil | name, email | Datos actualizados.
-PU-22 | Eliminar cuenta | password correcto | Cuenta eliminada correctamente.
+PU-21 | Update profile | name, email | Data updated.
+PU-22 | Delete account | correct password | Account deleted successfully.
 
-## 2- Usuario Aprendiz (Apprentice)
+## 2- Apprentice User (Apprentice)
 
-### Archivo: LoginTest.php
+### File: LoginTest.php
 
-ID | Caso de Prueba | Datos de Entrada | Resultado Esperado
+ID | Test Case | Input Data | Expected Result
 -- | -- | -- | --
-PU-23 | Login aprobado | usuario approved | Acceso permitido.
-PU-24 | Login pendiente | status pending | Acceso bloqueado.
-PU-25 | Password inválido | credenciales incorrectas | Autenticación fallida.
-PU-26 | Email inexistente | email inválido | Acceso denegado.
+PU-23 | Approved login | approved user | Access allowed.
+PU-24 | Pending login | status pending | Access blocked.
+PU-25 | Invalid password | incorrect credentials | Authentication failed.
+PU-26 | Non-existent email | invalid email | Access denied.
 
-### Archivo: RegistrationTest.php
+### File: RegistrationTest.php
 
-ID | Caso de Prueba | Datos de Entrada | Resultado Esperado
+ID | Test Case | Input Data | Expected Result
 -- | -- | -- | --
-PU-27 | Registro aprendiz | datos válidos | Usuario queda en estado pending.
-PU-28 | Notificación a instructor | mismo payload | Instructor recibe notificación.
+PU-27 | Apprentice registration | valid data | User remains in pending status.
+PU-28 | Instructor notification | same payload | Instructor receives notification.
 
-### Archivo: SentTest.php
+### File: SentTest.php
 
-| ID | Caso de Prueba | Resultado Esperado |
+| ID | Test Case | Expected Result |
 |---|---| -- 
-| PU-29 | Ver PQRS archivadas propias | Solo visualiza su dependencia. 
-| PU-30 | Restricción de otras dependencias | No visualiza PQRS externas. 
+| PU-29 | View own archived PQRS | Only views its own dependence. 
+| PU-30 | Restriction of other dependences | Does not view external PQRS. 
 
-## 3- Usuario Instructor
+## 3- Instructor User
 
-### Archivo: LoginTest.php
+### File: LoginTest.php
 
- ID | Caso de Prueba | Resultado Esperado 
+ ID | Test Case | Expected Result 
 ---|---|--
- PU-31 | Login aprobado | Acceso permitido. 
- PU-32 | Login pendiente | Acceso bloqueado. 
+ PU-31 | Approved login | Access allowed. 
+ PU-32 | Pending login | Access blocked. 
 
-### Archivo: NotificationsTest.php
+### File: NotificationsTest.php
 
- ID | Caso de Prueba | Resultado Esperado 
+ ID | Test Case | Expected Result 
 ---|---|--
- PU-33 | Filtrar notificaciones | Correcto filtrado. 
- PU-34 | Actualizar estado aprendiz | Estado actualizado. 
- PU-35 | Estado inválido | Operación rechazada. 
+ PU-33 | Filter notifications | Correct filtering. 
+ PU-34 | Update apprentice status | Status updated. 
+ PU-35 | Invalid status | Operation rejected. 
 
-## 4- Pruebas Compartidas Backend
+## 4- Shared Backend Tests
 
-### Archivo: CreatePqrsdTest.php
+### File: CreatePqrsdTest.php
 
- ID | Caso de Prueba | Resultado Esperado 
+ ID | Test Case | Expected Result 
 ---|---|--
- PU-36 | Validar campos requeridos | Validación activa. 
- PU-37 | Ficha inactiva | Creación bloqueada. 
- PU-38 | Validar archivos adjuntos | Tipo y tamaño controlados. 
- PU-39 | Crear PQR válida | Registro exitoso. 
+ PU-36 | Validate required fields | Validation active. 
+ PU-37 | Inactive training group | Creation blocked. 
+ PU-38 | Validate attachments | Type and size controlled. 
+ PU-39 | Create valid PQR | Successful record creation. 
 
-### Archivo: ElectronicIndexTest.php
+### File: ElectronicIndexTest.php
 
- ID | Caso de Prueba | Resultado Esperado 
+ ID | Test Case | Expected Result 
 ---|---
- PU-40 | Crear carpeta anual automática | Carpeta creada correctamente. 
- PU-41 | Listar archivos por año | Archivos retornados correctamente. 
+ PU-40 | Create automatic yearly folder | Folder created correctly. 
+ PU-41 | List files by year | Files returned correctly. 
 
-### Archivo: ExplorerPdfTest.php
+### File: ExplorerPdfTest.php
 
- ID | Caso de Prueba | Resultado Esperado 
+ ID | Test Case | Expected Result 
 ---|---|--
- PU-42 | Generar PDF | Documento almacenado correctamente. 
- PU-43 | Asociar tipo documento | Nombre final correcto. 
- PU-44 | Restricción aprendiz | Generación bloqueada. 
+ PU-42 | Generate PDF | Document stored correctly. 
+ PU-43 | Associate document type | Correct final name. 
+ PU-44 | Apprentice restriction | Generation blocked. 
 
-### Archivo: ExcelGenerateTest.php
+### File: ExcelGenerateTest.php
 
- ID | Caso de Prueba | Resultado Esperado 
+ ID | Test Case | Expected Result 
 ---|---|--
- PU-45 | Obtener PQRS recibidas | Datos correctos. 
- PU-46 | Mapear PQRS enviadas | Campos correctos. 
- PU-47 | Manejo de fallos | Error controlado. 
+ PU-45 | Retrieve received PQRS | Correct data. 
+ PU-46 | Map sent PQRS | Correct fields. 
+ PU-47 | Failure handling | Controlled error. 
 
-### Archivo: UserManagementTest.php
+### File: UserManagementTest.php
 
- ID | Caso de Prueba | Resultado Esperado 
+ ID | Test Case | Expected Result 
 ---|---|-- 
- PU-48 | Listar usuarios por rol | Permisos respetados. 
+ PU-48 | List users by role | Permissions respected. 
 
 
-# Pruebas de Caja Blanca — Frontend
+# White Box Tests — Frontend
 
-## 1- Autenticación
+## 1- Authentication
 
-ID | Caso de Prueba | Resultado Esperado
+ID | Test Case | Expected Result
 -- | -- | --
-PF-01 | Render formulario login | Campos visibles
-PF-02 | Validación campos vacíos | Mensajes de error
-PF-03 | Login exitoso | Solicitud POST enviada
-PF-04 | Login inválido | Mensaje error mostrado
+PF-01 | Render login form | Fields visible
+PF-02 | Empty fields validation | Error messages
+PF-03 | Successful login | POST request sent
+PF-04 | Invalid login | Error message displayed
 
 ## 2- Dashboard
 
-ID | Caso de Prueba | Resultado Esperado
+ID | Test Case | Expected Result
 -- | -- | --
-PF-05 | Render dashboard | Componentes cargados
-PF-06 | Carga de datos | Información visible
-PF-07 | Restricción por rol | Menús ocultos
+PF-05 | Render dashboard | Components loaded
+PF-06 | Data loading | Information visible
+PF-07 | Role restriction | Hidden menus
 
 ## 3- Explorer
 
-ID | Caso de Prueba | Resultado Esperado
+ID | Test Case | Expected Result
 -- | -- | --
-PF-08 | Navegar carpetas | Vista actualizada
-PF-09 | Subida archivo UI | Estado “Subiendo…” visible
-PF-10 | Mostrar hash | Hash renderizado correctamente
-PF-11 | Empty state | Mensaje centrado
+PF-08 | Navigate folders | Updated view
+PF-09 | File upload UI | “Uploading…” state visible
+PF-10 | Display hash | Hash rendered correctly
+PF-11 | Empty state | Centered message
 
-## 4- Componentes Compartidos
+## 4- Shared Components
 
-ID | Caso de Prueba | Resultado Esperado
+ID | Test Case | Expected Result
 -- | -- | --
-PF-12 | Notificaciones | Lista renderizada
-PF-13 | Índice electrónico | Tabla visible
-PF-14 | Formularios | Validaciones activas
+PF-12 | Notifications | Rendered list
+PF-13 | Electronic index | Visible table
+PF-14 | Forms | Active validations
+---
+
+# Testing Process Context
+
+## Execution Context
+
+The GeDocs system testing process was carried out under a Quality Assurance (QA) approach, combining functional, unit, and manual testing.
+
+The tests were executed in a controlled development environment using an iterative methodology and version control through Git, enabling the progressive identification and correction of issues before the final deployment.
+
+The main objective was to validate:
+
+- Proper operation of the document management system.
+- Integrity of archival records.
+- Compliance with business rules.
+- User experience and visual behavior.
 
 ---
 
-# Contexto del Proceso de Pruebas
+## Manual Testing
 
-## Contexto de Ejecución
+During this phase, manual reviews were conducted on the main system modules, identifying issues related to:
 
-El proceso de pruebas del sistema GeDocs fue realizado bajo un enfoque de aseguramiento de calidad (QA), combinando pruebas funcionales, unitarias y manuales.
+- Visual adjustments (UI/UX)
+- Form validations
+- Responsive behaviors
+- Role-based access control
 
-Las pruebas fueron ejecutadas en un entorno controlado de desarrollo utilizando metodología iterativa y control de versiones mediante Git, permitiendo la identificación y corrección progresiva de incidencias antes del despliegue final.
-
-El objetivo principal fue validar:
-
-- Correcto funcionamiento del sistema documental.
-- Integridad de los registros archivísticos.
-- Cumplimiento de reglas de negocio.
-- Experiencia de usuario y comportamiento visual.
-
+The detected issues were recorded, corrected, and revalidated until full functional stability was achieved.
 ---
 
-## Pruebas Manuales
+## Results
 
-Durante la fase se realizaron revisiones manuales sobre los módulos principales del sistema, identificando incidencias relacionadas con:
-
-- Ajustes visuales (UI/UX)
-- Validaciones de formularios
-- Comportamientos responsive
-- Control de accesos por rol
-
-Las incidencias detectadas fueron registradas, corregidas y verificadas nuevamente hasta lograr estabilidad funcional completa.
-
----
-
-## Resultados
-
-| Aspecto Evaluado | Resultado |
+| Evaluated Aspect | Result |
 |---|---|
-| Funcionalidad general | Aprobada |
-| Validaciones de sistema | Correctas |
-| Seguridad por roles | Verificada |
-| Integración de módulos | Estable |
-| Experiencia de usuario | Optimizada |
+| Overall functionality | Approved |
+| System validations | Correct |
+| Role-based security | Verified |
+| Module integration | Stable |
+| User experience | Optimized |
 
 ---
 
 
-# Pruebas de Rendimiento y Accesibilidad
+# Performance and Accessibility Testing
 
-Estas pruebas corresponden a la evaluación no funcional del sistema GeDocs, enfocadas en medir el rendimiento, la optimización de recursos y la accesibilidad de la aplicación.
-
----
-
-## Resultados de Rendimiento
-
-Se identificaron los siguientes hallazgos:
-
-- Tiempos altos de carga inicial (LCP).
-- Bloqueo del hilo principal por ejecución prolongada de JavaScript.
-- Uso de imágenes sin optimización.
-- Carga de recursos innecesarios en la aplicación.
-- Latencia en la respuesta del servidor.
+These tests correspond to the non-functional evaluation of the GeDocs system, focused on measuring performance, resource optimization, and application accessibility.
 
 ---
 
-## Resultados de Accesibilidad
+## Performance Results
 
-Se detectaron oportunidades de mejora en:
+The following findings were identified:
 
-- Imágenes sin atributos ALT.
-- Elementos sin etiquetas (labels) en formularios.
-- Bajo contraste en textos y botones.
-- Componentes sin nombres accesibles.
+- High initial load times (LCP).
+- Main thread blocking caused by prolonged JavaScript execution.
+- Use of non-optimized images.
+- Loading of unnecessary resources within the application.
+- Latency in server response.
+
 ---
 
-## Módulos Evaluados
+## Accessibility Results
 
-Las pruebas de rendimiento se aplicaron en los siguientes módulos del sistema:
+Opportunities for improvement were identified in:
+
+- Images without **ALT** attributes.
+- Form elements without associated **labels**.
+- Low contrast in texts and buttons, affecting readability.
+- Interactive components without accessible names for assistive technologies.
+
+## Evaluated Modules
+
+Performance tests were applied to the following system modules:
 
 - Login
-- Registro
+- Registration
 - Dashboard
-- Explorer de archivos
-- PQRSD
-- Perfil de usuario
-- Índice electrónico
-- Dependencias
-- Solicitudes
+- File Explorer
+- PQR
+- User Profile
+- Electronic Index
+- Departments
+- Requests
 
 ---
 
-Las pruebas confirma que el sistema GeDocs cumple con los criterios funcionales y técnicos definidos, garantizando un comportamiento estable previo a su implementación final.
+The tests confirm that the GeDocs system meets the defined functional and technical criteria, ensuring stable behavior prior to its final deployment.
 
-**Anexos:** La evidencia completa de ejecución de pruebas se encuentra documentada en los anexos PDF del  proyecto.
+**Annexes:** The complete evidence of test execution is documented in the project's PDF annexes.
