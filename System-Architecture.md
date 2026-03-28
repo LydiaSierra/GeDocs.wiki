@@ -6,15 +6,14 @@
 <img width="919" height="718" alt="Captura de pantalla 2026-03-27 033541" src="https://github.com/user-attachments/assets/a53a9b5e-3a8e-4bf2-aa86-52979ee2e9ee" />
 
 ## Component diagram
-<img width="1052" height="445" alt="image" src="https://github.com/user-attachments/assets/4765572e-d63e-45b2-82e7-51fd5345f061" />
+<img width="1048" height="446" alt="Captura de pantalla 2026-03-28 151755" src="https://github.com/user-attachments/assets/cc27a677-e62b-480f-9d2f-7ac9ff9bb5c1" />
 
 ## Deployment diagram
-<img width="1233" height="755" alt="diagrama_de_despliegue-Página-1 drawio" src="https://github.com/user-attachments/assets/f55a8267-6e75-408f-8374-1fe9dbc1fd18" />
-
+![diagrama-Página-1](https://github.com/user-attachments/assets/ad1cc49a-54c0-4277-bc44-567ace833403)
 
 ## Class diagram
-<img width="1288" height="1203" alt="diagrama_de_clases-Página-2 drawio" src="https://github.com/user-attachments/assets/10da495f-2499-4f1a-904a-094c79bd1193" />
-lases 
+![diagrama_CLASS-Página-2](https://github.com/user-attachments/assets/07a36906-46af-400a-9f97-8e5c81435588)
+
 
 
 
