@@ -15,12 +15,32 @@
 
 - [X] Create component diagrams.
 
- <img width="741" height="281" alt="Component diagram drawio" src="https://github.com/user-attachments/assets/9badb810-a7a7-4296-ba4d-bcf3dd960d62" /> 
+<img width="1048" height="446" alt="Captura de pantalla 2026-03-28 151755" src="https://github.com/user-attachments/assets/cc27a677-e62b-480f-9d2f-7ac9ff9bb5c1" />
+
 
 - [X] Write glossary of technical terms.  
+---
 
-<img width="611" height="595" alt="Screenshot 2026-03-25 132118" src="https://github.com/user-attachments/assets/29e0f939-c2be-4eda-a1c4-1cc2128e3464" />
+Term | Definition
+-- | --
+PQR | Petitions, Complaints, Claims, and Suggestions.
+GeDocs | Document Management System.
+TRD | Records Retention Table. Classifies documents by retention period.
+Inertia.js | Library that connects Laravel controllers with React components without a separate REST API.
+Sanctum | Laravel package for API token-based authentication.
+Spatie | Laravel library for advanced role and permission management.
+SPA | Single Page Application. The page does not fully reload; content updates dynamically.
+MVC | Model-View-Controller. Software architecture pattern.
+Eloquent | Laravel ORM to interact with the database using PHP.
+SHA-256 | Hash algorithm to detect duplicate documents when uploading files.
+PDF/A | ISO format for long-term preservation of electronic documents.
+Soft-delete | Logical deletion: the record is not physically removed but marked as deleted.
+Ficha | Training group composed of instructors and learners.
+Dependency | Organizational unit to which users and PQRs are assigned.
+Ventanilla Única | Role that receives all PQRs and assigns them to the corresponding dependency.
+SENA | National Learning Service. Institution for which the platform is developed.
 
+---
 
 # Implemented Stories.
 
