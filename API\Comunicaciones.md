@@ -2,28 +2,28 @@
 
 ---
 
-## API DE USUARIOS
+## USERS API
 
-### Visualizar todos los usuarios
-> Si el usuario es de rol "Admin" ve todos los usuarios, si es de rol Instructor ve solo los "Aprendices"
+### View all users
+> If the user has the "Admin" role, they can see all users. If the role is Instructor, they can only see "Apprentices".
 
 **METHOD:** `GET`
 ```
 /api/users
 ```
 
-### Visualizar un usuario
+### View a user
 **METHOD:** `GET`
 ```
 /api/users/{id del usuario}
 ```
 
-### Crear Usuario
+### Create User
 **METHOD:** `POST`
 ```
 /api/users/
 ```
-> El rol se asigna automáticamente como Aprendiz. Solo el administrador puede crear usuarios.
+> The role is automatically assigned as Apprentice. Only the administrator can create users.
 ```json
 {
     "type_document": "CC",
@@ -34,13 +34,13 @@
 }
 ```
 
-### Actualizar usuario
+### Update user
 **METHOD:** `PUT`
 ```
 /api/users/{id del usuario}
 ```
 
-### Cambiar el estado del usuario (active o pending)
+### Change user status (active or pending)
 **METHOD:** `PUT`
 ```
 /api/users/status/{id del usuario}/{estado}
@@ -52,113 +52,113 @@
 /api/users/{id del usuario}
 ```
 
-### Filtrar Usuarios
-> Se puede filtrar solo por `name`, `email`, `document_number`, `technical_sheet`
+### Filter Users
+> Can be filtered only by `name`, `email`, `document_number`, `technical_sheet`
 
 **METHOD:** `GET`
 ```
 /api/users/filter?{nombre del filtro}={valor del filtro}
 ```
 
-**Ejemplo:**
+**Example:**
 ```
 /api/users/filter?document_number=102030
 ```
 
-**Buscar por varios filtros:**
+**Search by multiple filters:**
 ```
 /api/users/filter?document_number=102030&email=andres@gmail.com&name=andres
 ```
 
 ---
 
-## API DE ARCHIVOS Y CARPETAS (GeDocs)
+## FILES AND FOLDERS API (GeDocs)
 
-### 1. Explorador y Navegación
+### 1. Explorer and Navigation
 
 #### `GET /explorer`
-Endpoint principal para cargar la estructura de archivos y carpetas.
+Main endpoint to load the structure of files and folders.
 
 **Query Params:**
-- `sheet_id` (Opcional): ID de la ficha técnica.
-- `folder_id` (Opcional): ID de la carpeta actual. Si es nulo, muestra las carpetas raíz (años).
-- `buscador` (Opcional): Término de búsqueda para filtrado global.
+- `sheet_id` (Optional): Technical sheet ID.
+- `folder_id` (Optional): Current folder ID. If null, shows root folders (years).
+- `search` (Optional): Search term for global filtering.
 
-**Respuesta:** Renderiza la vista `Explorer` vía Inertia con los objetos `folders` y `files`.
+**Response:** Renders the `Explorer` view via Inertia with the `folders` and `files` objects.
 
 ---
 
-### 2. Gestión de Carpetas
+### 2. Folder Management
 
 #### `POST /folders`
-Crea una nueva carpeta.
-- **Cuerpo (JSON):** `name`, `parent_id`, `sheet_number_id`, `folder_code`.
+Creates a new folder.
+- **Body (JSON):** `name`, `parent_id`, `sheet_number_id`, `folder_code`.
 
 #### `PUT /folders/{folderId}`
-Actualiza o renombra una carpeta existente.
-- **Cuerpo (JSON):** `name`, `folder_code`.
+Updates or renames an existing folder.
+- **Body (JSON):** `name`, `folder_code`.
 
 #### `POST /folders/move-mixed`
-Mueve una selección de carpetas y archivos a una nueva ubicación.
-- **Cuerpo (JSON):** `target_folder_id`, `folders` (array de IDs), `files` (array de IDs).
+Moves a selection of folders and files to a new location.
+- **Body (JSON):** `target_folder_id`, `folders` (array of IDs), `files` (array of IDs).
 
 ---
 
-### 3. Gestión de Archivos
+### 3. File Management
 
 #### `POST /folders/{id}/upload`
-Sube uno o más archivos a una carpeta específica.
-- **Cuerpo (Multipart/Form-Data):** `files[]` (array de archivos).
-- **Lógica especial:**
-  - Genera un código secuencial (`file_code`) basado en el máximo global.
-  - Genera un hash SHA256 del contenido.
-  - Renombra el archivo en disco: `AÑO-Ex-COD-SEQ-HASH-NombreOriginal.pdf`.
+Uploads one or more files to a specific folder.
+- **Body (Multipart/Form-Data):** `files[]` (array of files).
+- **Special Logic:**
+  - Generates a sequential code (`file_code`) based on the global maximum.
+  - Generates a SHA256 hash of the content.
+  - Renames the file on disk: `YEAR-Ex-COD-SEQ-HASH-OriginalName.pdf`.
 
 #### `GET /folders/file/download/{id}`
-Descarga un archivo específico.
+Downloads a specific file.
 
 #### `POST /folders/download-mixed-zip`
-Comprime y descarga una selección mixta de carpetas y archivos en un archivo ZIP.
+Compresses and downloads a mixed selection of folders and files as a ZIP file.
 
 ---
 
-### 4. Sistema de Papelera (Trash)
+### 4. Trash System
 
 #### `POST /folders/delete-mixed`
-Realiza un "borrado lógico" (mueve a la papelera) desactivando el flag `active`.
-- **Cuerpo (JSON):** `folders` (array de IDs), `files` (array de IDs).
+Performs a "logical delete" (moves to trash) by deactivating the `active` flag.
+- **Body (JSON):** `folders` (array of IDs), `files` (array of IDs).
 
 #### `POST /folders/restore-mixed`
-Restaura elementos de la papelera volviendo a activar el flag `active`.
+Restores items from the trash by reactivating the `active` flag.
 
 #### `GET /folders/archived`
-Lista todos los elementos que están actualmente en la papelera (`active = false`).
+Lists all items currently in the trash (`active = false`).
 
 ---
 
-### Estructura de Datos (Modelo File)
+### Data Structure (File Model)
 
-| Campo | Descripción |
+| Field | Description |
 |---|---|
-| `name` | Nombre estandarizado visible |
-| `file_code` | Código consecutivo (ej: `008`) |
-| `hash` | Hash SHA256 para verificar integridad |
-| `path` | Ruta física en el storage |
-| `folder_id` | Referencia a la carpeta contenedora |
+| `name` | Standardized visible name |
+| `file_code` | Consecutive code (e.g., `008`) |
+| `hash` | SHA256 hash for integrity verification |
+| `path` | Physical path in storage |
+| `folder_id` | Reference to the containing folder |
 
 ---
 
-## API DE FICHAS
+## SHEETS API
 
-### Listar todas las fichas
-> Obtiene las fichas asociadas al usuario autenticado según su rol (Instructor / Aprendices).
+### List all sheets
+> Retrieves the sheets associated with the authenticated user based on their role (Instructor / Apprentices).
 
 **METHOD:** `GET`
 ```
 /sheetsNumber
 ```
 
-**Respuesta exitosa (200 OK):**
+**Successful Response (200 OK):**
 ```json
 {
   "message": "Fichas encontradas",
@@ -182,18 +182,18 @@ Lista todos los elementos que están actualmente en la papelera (`active = false
 }
 ```
 
-### Buscar ficha por número
+### Search Sheet by Number
 **METHOD:** `GET`
 ```
 /api/sheets/{numero_de_la_ficha}
 ```
 
-**Ejemplo:**
+**Example:**
 ```
 /api/sheets/2578
 ```
 
-**Respuesta:**
+**Successful Response (200 OK):**
 ```json
 {
   "success": true,
@@ -202,7 +202,7 @@ Lista todos los elementos que están actualmente en la papelera (`active = false
 }
 ```
 
-### Crear una nueva ficha (Solo Admin)
+### Create a New Sheet (Admin Only)
 **METHOD:** `POST`
 ```
 /sheets
@@ -215,7 +215,7 @@ Lista todos los elementos que están actualmente en la papelera (`active = false
 }
 ```
 
-**Respuesta (200 OK):**
+**Successful Response (200 OK):**
 ```json
 {
   "number": "3002085",
@@ -226,7 +226,7 @@ Lista todos los elementos que están actualmente en la papelera (`active = false
 }
 ```
 
-### Actualizar una ficha (Solo Admin)
+### Update a Sheet (Admin Only)
 **METHOD:** `PUT`
 ```
 /sheets/{id}
@@ -241,7 +241,7 @@ Lista todos los elementos que están actualmente en la papelera (`active = false
 }
 ```
 
-**Respuesta (200 OK):**
+**Successful Response (200 OK):**
 ```json
 {
   "success": true,
@@ -257,13 +257,13 @@ Lista todos los elementos que están actualmente en la papelera (`active = false
 }
 ```
 
-### Eliminar una ficha (Solo Admin)
+### Delete a Sheet (Admin Only)
 **METHOD:** `DELETE`
 ```
 /api/sheets/{id_de_la_ficha}
 ```
 
-**Respuesta:**
+**Response**
 ```json
 {
   "success": true,
@@ -271,24 +271,24 @@ Lista todos los elementos que están actualmente en la papelera (`active = false
 }
 ```
 
-### Agregar un usuario a una ficha
+### Add a User to a Sheet
 
-**Reglas de validación:**
-- **500:** No se permite agregar usuarios con rol `Admin`.
-- **403:** Un Instructor no puede modificar fichas en las que no está asignado.
-- **409:** No se permite agregar un usuario que ya está vinculado a la ficha.
+**Validation Rules:**
+- **500:** Users with the `Admin` role cannot be added.
+- **403:** An Instructor cannot modify sheets they are not assigned to.
+- **409:** Cannot add a user who is already linked to the sheet.
 
 **METHOD:** `POST`
 ```
 /api/sheets/add/user/{numero_ficha}/{id_usuario}
 ```
 
-**Ejemplo:**
+**Example:**
 ```
 /api/sheets/add/user/2578923/15
 ```
 
-**Respuesta exitosa:**
+**Successful Response:**
 ```json
 {
   "success": true,
@@ -296,25 +296,25 @@ Lista todos los elementos que están actualmente en la papelera (`active = false
 }
 ```
 
-**Errores comunes:**
-1. Ficha no encontrada → 404
-2. Usuario no encontrado → 404
-3. Usuario ya está en la ficha → 409
-4. Instructor sin permiso sobre esta ficha → 403
-5. No puedes agregar un Admin → 500
+**Common Errors:**
+1. Sheet not found → 404
+2. User not found → 404
+3. User already assigned to the sheet → 409
+4. Instructor without permission for this sheet → 403
+5. Cannot add an Admin → 500
 
-### Eliminar un usuario de una ficha (Solo Admin)
+### Remove a user from a sheet (Admin Only)
 **METHOD:** `DELETE`
 ```
 /api/sheets/delete/user/{numero_ficha}/{id_usuario}
 ```
 
-**Ejemplo:**
+**Example:**
 ```
 /api/sheets/delete/user/2578923/15
 ```
 
-**Respuesta exitosa:**
+**Successful Response:**
 ```json
 {
   "success": true,
@@ -322,23 +322,23 @@ Lista todos los elementos que están actualmente en la papelera (`active = false
 }
 ```
 
-**Errores:**
-1. Ficha no encontrada → 404
-2. Usuario no pertenece a la ficha → 404
+**Errors:**
+1. Sheet not found → 404
+2. User does not belong to the sheet → 404
 
 ---
 
-## API DE PQRs
+## PQR API
 
-### 1.1 Listar PQRs
-**METHOD:** `GET /api/pqrs` *(Requiere Autenticación)*
+### 1.1 List PQs
+**METHOD:** `GET /api/pqrs` *(Authentication Required)*
 
-Obtiene el listado de PQRs filtradas según el rol del usuario.
+Retrieves the list of PQRs filtered according to the user's role.
 
 **Query Params:**
-- `archived` (boolean, opcional): `true` para ver archivadas, `false` para bandeja de entrada.
+- `archived` (boolean, optional): `true` to view archived, `false` for inbox.
 
-**Respuesta (200 OK):**
+**Response (200 OK):**
 ```json
 {
   "data": [
@@ -352,26 +352,26 @@ Obtiene el listado de PQRs filtradas según el rol del usuario.
       "created_at": "2024-03-21T..."
     }
   ],
-  "message": "PQRs obtenidas exitosamente"
+  "message": "PQR obtenidas exitosamente"
 }
 ```
 
-### 1.2 Crear una PQR
-**METHOD:** `POST /api/pqrs` *(Acceso Público)*
+### 1.2 Create a PQR
+**METHOD:** `POST /api/pqrs` *(Public Access)*
 
 **Body (Multipart/Form-Data):**
-- `sender_name` (string, requerido): Nombre del remitente.
-- `affair` (string, requerido): Asunto.
-- `description` (string, requerido): Detalle de la solicitud.
-- `request_type` (string, requerido): `Peticion`, `Queja`, `Reclamo`, `Sugerencia`, `Otro`.
-- `number` (string, requerido): Número de ficha técnica relacionada.
-- `document_type` (string, requerido): `CC`, `TI`, `CE`.
-- `document` (string): Número de identificación.
-- `email` (string): Correo para notificaciones.
-- `attachments[]` (files): Archivos adjuntos (pdf, docx, jpg, png). Máx 5MB c/u.
-- `dependency_id` (int, opcional): ID de la dependencia destino.
+- `sender_name` (string, required): Name of the sender.
+- `affair` (string, required): Subject.
+- `description` (string, required): Request details.
+- `request_type` (string, required): `Peticion`, `Queja`, `Reclamo`, `Sugerencia`, `Otro`.
+- `number` (string, required): Related technical sheet number.
+- `document_type` (string, required): `CC`, `TI`, `CE`.
+- `document` (string): Identification number.
+- `email` (string): Email for notifications.
+- `attachments[]` (files): Attached files (pdf, docx, jpg, png). Max 5MB each.
+- `dependency_id` (int, optional): ID of the target dependency.
 
-**Respuesta (201 Created):**
+**Response (201 Created):**
 ```json
 {
   "data": { "id": 45, "sender_name": "Juan Perez" },
@@ -379,14 +379,14 @@ Obtiene el listado de PQRs filtradas según el rol del usuario.
 }
 ```
 
-### 1.3 Finalizar y Cerrar PQR
-**METHOD:** `POST /api/pqr/{id}/finalize` *(Requiere Autenticación)*
+### 1.3 Finalize and Close PQR
+**METHOD:** `POST /api/pqr/{id}/finalize` *(Requires Authentication)*
 
 **Body (Multipart/Form-Data):**
-- `response_message` (string, requerido): Mensaje de cierre (mín 10 caracteres).
-- `attachments[]` (files): Documentos finales de soporte.
+- `response_message` (string, required): Closing message (min 10 characters).
+- `attachments[]` (files): Final support documents.
 
-**Respuesta (200 OK):**
+**Response (200 OK):**
 ```json
 {
   "data": { "id": 1, "response_status": "closed", "state": true },
@@ -396,17 +396,23 @@ Obtiene el listado de PQRs filtradas según el rol del usuario.
 
 ---
 
-## COMUNICACIONES
+## COMMUNICATIONS
 
-### 2.1 Crear Comunicación (Respuesta Admin)
-**METHOD:** `POST /api/pqr/{id}/comunicaciones` *(Requiere Autenticación)*
+### 2.1 Create Communication (Admin Response)
+**METHOD:** `POST /api/pqr/{id}/comunicaciones` *(Requires Authentication)*
 
 **Body:**
-- `message` (string, requerido): Contenido del mensaje.
-- `requires_response` (boolean): Si es `true`, genera un link de respuesta para el usuario.
-- `attachments[]` (files): Archivos adjuntos.
+- `message` (string, required): Message content.
+- `requires_response` (boolean): If `true`, generates a response link for the user.
+- `attachments[]` (files): Attached files.
 
-**Respuesta (201 Created):**
+**Response (201 Created):**
+```json
+{
+  "data": { "id": 10, "message": "...", "attached_supports": [] },
+  "response_url": "http://.../pqr/responder/generated-uuid",
+  "message": "Communication sent successfully"
+}
 ```json
 {
   "data": { "id": 10, "message": "...", "attached_supports": [] },
@@ -415,14 +421,14 @@ Obtiene el listado de PQRs filtradas según el rol del usuario.
 }
 ```
 
-### 2.2 Procesar Respuesta de Usuario
-**METHOD:** `POST /api/pqr/responder/{uuid}` *(Acceso Público vía UUID)*
+### 2.2 Process User Response
+**METHOD:** `POST /api/pqr/responder/{uuid}` *(Public Access via UUID)*
 
 **Body:**
-- `message` (string, requerido): Texto de la respuesta.
-- `attachments[]` (files): Archivos de soporte.
+- `message` (string, required): Response text.
+- `attachments[]` (files): Supporting files.
 
-**Respuesta (201 Created):**
+**Response (201 Created):**
 ```json
 {
   "message": "Respuesta enviada exitosamente"
@@ -431,39 +437,39 @@ Obtiene el listado de PQRs filtradas según el rol del usuario.
 
 ---
 
-## GENERACIÓN DE PDF
+## PDF GENERATION
 
-### `POST /api/pdf/generate-response` *(Requiere Autenticación)*
+### `POST /api/pdf/generate-response` *(Requires Authentication)*
 
-Genera una Carta Oficial en PDF con QR de validación y fusiona archivos de soporte.
+Generates an official PDF letter with a validation QR code and merges supporting files.
 
-**Librerías utilizadas:**
-- **DomPDF** (`barryvdh/laravel-dompdf`): Renderiza la plantilla Blade a PDF.
-- **PDFMerger** (`webklex/laravel-pdfmerger`): Fusiona el PDF principal con los `support_files`.
+**Libraries Used:**
+- **DomPDF** (`barryvdh/laravel-dompdf`): Renders the Blade template to PDF.
+- **PDFMerger** (`webklex/laravel-pdfmerger`): Merges the main PDF with the `support_files`.
 
 **Body (Multipart/Form-Data):**
 
-| Campo | Descripción |
+| Field | Description |
 |---|---|
-| `pqr_id` | Requerido |
-| `folder_id` | Para guardar en el explorador |
-| `codigo`, `fecha`, `lugar` | Encabezado |
-| `tratamiento`, `nombres`, `cargo`, `empresa`, `direccion`, `ciudad` | Destinatario |
-| `asunto`, `saludo`, `texto` | Contenido |
-| `despedida1` a `despedida3`, `firma_nombres`, `firma_cargo`, `footer_text` | Firma y cierre |
-| `logo_file` | Imagen del logo (PNG/JPG) |
-| `signature_file` | Imagen de la firma |
-| `support_files[]` | PDFs adicionales a anexar |
+| `pqr_id` | Required |
+| `folder_id` | To save in the explorer |
+| `codigo`, `fecha`, `lugar` | Header |
+| `tratamiento`, `nombres`, `cargo`, `empresa`, `direccion`, `ciudad` | Recipient |
+| `asunto`, `saludo`, `texto` | Content |
+| `despedida1` to `despedida3`, `firma_nombres`, `firma_cargo`, `footer_text` | Signature and closing |
+| `logo_file` | Logo image (PNG/JPG) |
+| `signature_file` | Signature image |
+| `support_files[]` | Additional PDFs to attach |
 
-**Flujo de proceso:**
-1. Genera el PDF base (Carta).
-2. Genera un Código QR apuntando a la URL de descarga.
-3. Fusiona el PDF base con los `support_files`.
-4. Almacena el resultado en `storage/app/public/pdf_responses/`.
-5. Registra el archivo como soporte de tipo `ENV` (Enviado) en la base de datos.
-6. Notifica por correo al usuario con el documento adjunto.
+**Process Flow:**
+1. Generate the base PDF (Letter).
+2. Generate a QR code pointing to the download URL.
+3. Merge the base PDF with the `support_files`.
+4. Store the result in `storage/app/public/pdf_responses/`.
+5. Register the file as support of type `ENV` (Sent) in the database.
+6. Notify the user via email with the attached document.
 
-**Respuesta (200 OK):**
+**Response (200 OK):**
 ```json
 {
   "message": "Respuesta enviada y PDFs fusionados exitosamente.",
@@ -474,11 +480,11 @@ Genera una Carta Oficial en PDF con QR de validación y fusiona archivos de sopo
 
 ---
 
-## GENERACIÓN DE QR
+## QR GENERATION
 
 ### `GET /qrcode`
 
-Crea una imagen PNG del QR que apunta a la URL indicada. La imagen se guarda en `storage/qrcodes`.
+Creates a PNG image of the QR code pointing to the specified URL. The image is saved in `storage/qrcodes`.
 
 **Body:**
 ```json
@@ -490,17 +496,16 @@ Crea una imagen PNG del QR que apunta a la URL indicada. La imagen se guarda en 
 
 ---
 
-## API DE NOTIFICACIONES
+## NOTIFICATIONS API
 
-> Todas las notificaciones están asociadas al usuario autenticado. Todos los endpoints requieren `auth:sanctum`.
+> All notifications are associated with the authenticated user. All endpoints require `auth:sanctum`.
 
-### Obtener todas las notificaciones
-**METHOD:** `GET`
+### Get all notifications
 ```
 /api/notifications
 ```
 
-**Respuesta:**
+**Response:**
 ```json
 {
   "success": true,
@@ -508,34 +513,33 @@ Crea una imagen PNG del QR que apunta a la URL indicada. La imagen se guarda en 
 }
 ```
 
-### Obtener solo notificaciones no leídas
+### Get Unread Notifications Only
 **METHOD:** `GET`
 ```
 /api/notifications/filter/unread
 ```
 
-### Obtener solo notificaciones leídas
+### Get Read Notifications Only
 **METHOD:** `GET`
 ```
 /api/notifications/filter/read
 ```
 
-### Ver una notificación específica
+### Get a Specific Notification
 **METHOD:** `GET`
 ```
 /api/notifications/{id}
 ```
 
-**Errores:**
-1. 404: Notificación no encontrada para este usuario.
-
+**Errors:**
+1. 404: Notification not found for this user.
 ### Marcar una notificación como leída
 **METHOD:** `POST`
 ```
 /api/notifications/{id}/mark-as-read
 ```
 
-**Respuesta:**
+**Response:**
 ```json
 {
   "success": true,
@@ -543,25 +547,25 @@ Crea una imagen PNG del QR que apunta a la URL indicada. La imagen se guarda en 
 }
 ```
 
-**Errores:**
-1. 404: La notificación no pertenece al usuario o no existe.
+**Errors:**
+1. 404: The notification does not belong to the user or does not exist.
 
 ---
 
-## Reglas importantes de notificaciones
+## Important Notification Rules
 
-- Solo se pueden ver notificaciones del usuario autenticado.
-- No es posible acceder a notificaciones de otros usuarios.
-- Las notificaciones se devuelven en orden descendente por fecha.
-- Una notificación ya leída no se vuelve a marcar como no leída.
+- Only notifications of the authenticated user can be viewed.
+- It is not possible to access notifications of other users.
+- Notifications are returned in descending order by date.
+- A notification that has already been read cannot be marked as unread again.
 
 ---
 
-## Mensajes de Error Comunes
+## Common Error Messages
 
-| Código | Mensaje | Causa |
+| Code | Message | Cause |
 |---|---|---|
-| **404** | PQR no encontrada | El ID proporcionado no existe en la base de datos. |
-| **422** | Esta PQR ya ha sido respondida | Se intenta responder una PQR cerrada o ya atendida. |
-| **410** | Este enlace ha expirado | El UUID de respuesta superó el tiempo límite (7 días). |
-| **500** | Error al generar la respuesta | Fallo interno en DomPDF o permisos de escritura en disco. |
+| **404** | PQR not found | The provided ID does not exist in the database. |
+| **422** | This PQR has already been responded to | Attempted to respond to a closed or already handled PQR. |
+| **410** | This link has expired | The response UUID exceeded the time limit (7 days). |
+| **500** | Error generating the response | Internal DomPDF failure or insufficient disk write permissions. |
