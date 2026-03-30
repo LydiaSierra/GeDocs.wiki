@@ -10,7 +10,8 @@
 
 
 ## Deployment diagram
-![diagrama-Página-1](https://github.com/user-attachments/assets/ad1cc49a-54c0-4277-bc44-567ace833403)
+![Diagramas finales-Página-11](https://github.com/user-attachments/assets/fddf3e9f-d404-40f6-b653-25ac97a34fdf)
+
 
 ## Class diagram
 ![diagrama_CLASS-Página-2](https://github.com/user-attachments/assets/07a36906-46af-400a-9f97-8e5c81435588)
