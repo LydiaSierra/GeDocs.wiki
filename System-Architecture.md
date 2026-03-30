@@ -6,7 +6,8 @@
 <img width="919" height="718" alt="Captura de pantalla 2026-03-27 033541" src="https://github.com/user-attachments/assets/a53a9b5e-3a8e-4bf2-aa86-52979ee2e9ee" />
 
 ## Component diagram
-<img width="1048" height="446" alt="Captura de pantalla 2026-03-28 151755" src="https://github.com/user-attachments/assets/cc27a677-e62b-480f-9d2f-7ac9ff9bb5c1" />
+<img width="1047" height="448" alt="Captura de pantalla 2026-03-30 122714" src="https://github.com/user-attachments/assets/fd83a6e4-909f-48d0-ba02-9cd2b34c7e4f" />
+
 
 ## Deployment diagram
 ![diagrama-Página-1](https://github.com/user-attachments/assets/ad1cc49a-54c0-4277-bc44-567ace833403)
