@@ -16,10 +16,8 @@
 ![diagrama_CLASS-Página-2](https://github.com/user-attachments/assets/07a36906-46af-400a-9f97-8e5c81435588)
 
 
-
-
 ## Navigation diagram
-<img width="706" height="551" alt="Diagrama de navegacion drawio" src="https://github.com/user-attachments/assets/88508e6f-c44c-4145-a51f-7c3aa8b32913" />
+<img width="999" height="747" alt="Captura de pantalla 2026-03-30 123925" src="https://github.com/user-attachments/assets/cffa186e-3bc5-4258-9b8c-82e1dedbe4e3" />
 
 
 ## Architectural Style
