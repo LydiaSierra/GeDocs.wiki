@@ -3,14 +3,14 @@
 | Name | Role |
 |-----------------------------|-----------------------|  
 |Genesis Elizabeth Navas Lara |Documentation          |
-|Juan Manuel Velez            |BackEnd                |
-|Lydia Sierra                 |Scrum Master/fronEnd   |
-|Luisa Coy                    |Frontend               |
-|Sebastian Catellanos         |BackEnd                |
-|Johan Alexis Rendón Granada  |Scrum Master/Back End  |
-|Juan Camilo Sanchez Fernandez||BackEnd               |
+|Juan Manuel Velez            |Backend                |
+|Lydia Sierra                 |Scrum Master           |
+|Luisa Coy                    |Backend                |
+|Sebastian Catellanos         |Frontend               |
+|Johan Alexis Rendón Granada  |Pruebas                |
+|Juan Camilo Sanchez Fernandez||Frontend / BackEnd    |
 |Juan Manuel Rios Ricaurte    |frontEnd               |
-|Julio Alexis Hoyos           |frontEnd               |
+|Julio Alexis Hoyos           |full stack             |
 
 # Project Licenses
 
