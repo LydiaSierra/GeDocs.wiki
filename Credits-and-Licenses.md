@@ -101,8 +101,37 @@ This section provides context for the project within international standards, na
 - Administrator: User with full control over system configuration, security, and auditing.
 
 
-### Development Tools
+## Development Tools
+
+### Code Editor
 
 - Visual Studio Code: Code editor used for development.
-- GitHub: Version control and collaboration platform. 
 
+### Version Control and Collaboration
+
+- GitHub: Version control and collaboration platform.
+
+### Design
+
+- Figma: UI/UX design and prototyping tool used to create the system mockups and interface designs.
+
+### Database Management
+
+- MySQL Workbench: Visual tool for database design, management, and query execution.
+
+### API Testing
+
+- Postman: Tool used for testing and validating API endpoints during development.
+
+### Backend Tools
+
+- Composer: PHP dependency manager used to install and manage backend packages.
+- Laravel Breeze: Starter kit used as the base authentication scaffolding.
+- Laravel Pint: PHP code formatter used to maintain consistent code style.
+- Laravel Sail: Docker-based development environment for local setup.
+- PEST PHP: Testing framework used for backend unit tests.
+
+### Frontend Tools
+
+- Node.js / npm: JavaScript runtime and package manager used to install and manage frontend dependencies.
+- Vite: Frontend bundler and development server, also used for frontend unit testing.
