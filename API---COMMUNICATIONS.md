@@ -69,21 +69,8 @@ GET /api/users/filter?{filter_name}={filter_value}
 
 ## FILES AND FOLDERS API (GeDocs)
 
-### 1. Explorer and Navigation
 
-#### `GET /explorer`
-Main endpoint to load the structure of files and folders.
-
-**Query Params:**
-- `sheet_id` (Optional): Technical sheet ID.
-- `folder_id` (Optional): Current folder ID. If null, shows root folders (years).
-- `search` (Optional): Search term for global filtering.
-
-**Response:** Renders the `Explorer` view via Inertia with the `folders` and `files` objects.
-
----
-
-### 2. Folder Management
+### 1. Folder Management
 
 #### `POST /folders`
 Creates a new folder.
@@ -99,7 +86,7 @@ Moves a selection of folders and files to a new location.
 
 ---
 
-### 3. File Management
+### 2. File Management
 
 #### `POST /folders/{id}/upload`
 Uploads one or more files to a specific folder.
@@ -117,7 +104,7 @@ Compresses and downloads a mixed selection of folders and files as a ZIP file.
 
 ---
 
-### 4. Trash System
+### 3. Trash System
 
 #### `POST /folders/delete-mixed`
 Performs a "logical delete" (moves to trash) by deactivating the `active` flag.
