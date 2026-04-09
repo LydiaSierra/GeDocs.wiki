@@ -3,7 +3,7 @@
 ![diagrama base de datos](https://github.com/user-attachments/assets/cc9867d6-b013-4e19-8a51-c4b4660fa73e)
 
 ## Functional diagram
-<img width="919" height="718" alt="Captura de pantalla 2026-03-27 033541" src="https://github.com/user-attachments/assets/a53a9b5e-3a8e-4bf2-aa86-52979ee2e9ee" />
+![GeDocs_Diagrama_Funcional](https://github.com/user-attachments/assets/ffa1fac6-7723-4865-8b2c-06f6d7b438a3)
 
 ## Component diagram
 ![GeDocs_ComponentDiagram (1)](https://github.com/user-attachments/assets/5fe56f93-aee2-4fda-a0d1-77546dcbdecf)
