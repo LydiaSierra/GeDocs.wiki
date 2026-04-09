@@ -1,6 +1,6 @@
 # General Diagrams
 ## Diagama Database
-![base de datos](https://github.com/user-attachments/assets/fcd167eb-62ea-4a7a-bc58-2d93335a6393)
+![diagrama base de datos](https://github.com/user-attachments/assets/cc9867d6-b013-4e19-8a51-c4b4660fa73e)
 
 ## Functional diagram
 <img width="919" height="718" alt="Captura de pantalla 2026-03-27 033541" src="https://github.com/user-attachments/assets/a53a9b5e-3a8e-4bf2-aa86-52979ee2e9ee" />
