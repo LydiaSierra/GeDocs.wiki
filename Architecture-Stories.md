@@ -88,17 +88,20 @@ Term | Definition
 
 # Impact on Security/Performance/Availability.
 
-| Story | Module / Functionality                  | Security Impact  | Performance Impact  | Availability Impact |
-|----------|-----------------------------------------|-------------------------|---------------------------|------------------------------|
-| HU001    | Registration, Authentication, and Recovery  | Access control, credential validation, secure recovery | Optimized persistent sessions | High availability of login and recovery |
-| HU002    | User and Role Management             | Roles and permissions, change traceability | Efficient CRUD with filters | Dashboard always accessible |
-| HU003    | Groups and Instructors Management        | Role validation in assignments | CRUD with optimized soft-delete | Continuous group management |
-| HU004    | Dependency Management                 | Role-based permissions, deletion validation | Fast CRUD with filters | Organizational structure available |
-| HU005    | Hierarchical Folder/Series Structure| Regulatory validation and hierarchy | Efficient folder tree | Stable document organization |
-| HU006    | Document Upload and Classification     | Duplicate validation via hash, secure metadata | Automated PDF/A conversion | Repository accessible and reliable |
-| HU007    | Deadline Management and Acts               | Mandatory deadline validation | Fast act generation | Regulatory compliance guaranteed |
-| HU008    | PQRS Management                         | Role and status control | Optimized inbox, advanced filters | PQRS available in real time |
-| HU009    | Document Search and Download       | Access control on downloads | DB indexes for fast searches | Stable bulk download |
-| HU010    | Document Deletion and Restoration| Action audit, traceability | Efficient trash with filters | Restoration and deletion available |
-| HU011    | Notifications and Automation           | Security in alert delivery | Efficient notification engine | Alerts available at all times |
-| HU012    | Archived Communications               | Deadline validation, audit | Optimized archiving/unarchiving | Archived inbox always accessible |
+# Impact on Security / Performance / Availability
+
+| Story  | Module / Functionality                  | Security Impact                                      | Performance Impact                        | Availability Impact                          |
+|--------|------------------------------------------|------------------------------------------------------|--------------------------------------------|----------------------------------------------|
+| HU001  | Registration, Authentication, and Recovery | Access control, credential validation, secure recovery | Optimized persistent sessions              | High availability of login and recovery       |
+| HU002  | User and Role Management                 | Roles and permissions, change traceability           | Efficient CRUD with filters                | Dashboard always accessible                   |
+| HU003  | Course Sheets and Instructor Management  | Role validation in assignments                       | CRUD with optimized soft-delete            | Continuous group management                   |
+| HU004  | Dependency Management (Series/Subseries) | Role-based permissions, deletion validation          | Fast CRUD with filters                     | Organizational structure available            |
+| HU005  | Hierarchical Folder Structure            | Regulatory validation and hierarchy                  | Efficient folder tree                      | Stable document organization                  |
+| HU006  | Document Upload and Classification       | Duplicate validation via hash, secure metadata       | Automated PDF/A conversion                 | Repository accessible and reliable            |
+| HU007  | Deadline Management and Act Generation   | Mandatory deadline validation                        | Fast act generation                        | Regulatory compliance guaranteed              |
+| HU008  | PQRS Management                          | Role and status control                              | Optimized inbox, advanced filters          | PQRS available in real time                   |
+| HU009  | Document Search and Download             | Access control on downloads                          | DB indexes for fast searches               | Stable bulk download                          |
+| HU010  | Document Deletion and Restoration        | Action audit, traceability                           | Efficient trash with filters               | Restoration and deletion available            |
+| HU011  | Notifications and Automation             | Security in alert delivery                           | Efficient notification engine              | Alerts available at all times                 |
+| HU012  | Automatic Generation of Acts and Radicados | Legal evidence, immutable records, audit trail       | Optimized act generation and storage       | Acts permanently available                    |
+| HU013  | Document Download                        | Access control, compliance validation                | Optimized ZIP generation and downloads     | Offline access guaranteed                     |
