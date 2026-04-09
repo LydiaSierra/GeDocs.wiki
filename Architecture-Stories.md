@@ -24,13 +24,26 @@
 
 Term | Definition
 -- | --
-PQR | Petitions, Complaints, Claims, and Suggestions.
-GeDocs | Document Management System SENA.
-PDF/A | ISO format for long-term preservation of electronic documents.
-Ficha | Training group composed of instructors and learners.
-Dependency | Organizational unit to which users and PQRs are assigned.
-Ventanilla Única | Role that receives all PQRs and assigns them to the corresponding dependency.
-SENA | National Learning Service. Institution for which the platform is developed.
+# Glossary of Technical Terms
+
+| Term           | Definition                                                                 |
+|----------------|-----------------------------------------------------------------------------|
+| PQR            | Petitions, Complaints, Claims, and Suggestions.                            |
+| GeDocs         | Document Management System for SENA.                                       |
+| TRD            | Records Retention Table. Classifies documents according to their retention period. |
+| Inertia.js     | Library that connects Laravel controllers with React components without a separate REST API. |
+| Sanctum        | Laravel package for API token-based authentication.                        |
+| Spatie         | Laravel library for advanced role and permission management.               |
+| SPA            | Single Page Application. The page does not fully reload; content updates dynamically. |
+| MVC            | Model-View-Controller. Software architecture pattern.                      |
+| Eloquent       | Laravel ORM to interact with the database using PHP.                       |
+| PDF/A          | ISO format for long-term preservation of electronic documents.             |
+| Soft-delete    | Logical deletion: the record is not physically removed but marked as deleted. |
+| Training Group | SENA learning group composed of instructors and learners.                  |
+| Dependency     | Organizational unit to which users and PQRs are assigned.                  |
+| Single Window  | Role responsible for receiving all PQRs and assigning them to the corresponding dependency. |
+| SENA           | National Learning Service. Institution for which the platform is developed. |
+
 
 ---
 
