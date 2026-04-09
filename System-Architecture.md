@@ -5,10 +5,8 @@
 ## Functional diagram
 <img width="919" height="718" alt="Captura de pantalla 2026-03-27 033541" src="https://github.com/user-attachments/assets/a53a9b5e-3a8e-4bf2-aa86-52979ee2e9ee" />
 
-## Compon
-<img width="1689" height="781" alt="GeDocs_ComponentDiagram (1) drawio" src="https://github.com/user-attachments/assets/048d69b7-38bf-4ab2-9b62-7f3e32e500cb" />
-ent diagram
-
+## Component diagram
+![GeDocs_ComponentDiagram (1)](https://github.com/user-attachments/assets/5fe56f93-aee2-4fda-a0d1-77546dcbdecf)
 
 
 
