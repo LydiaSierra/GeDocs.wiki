@@ -1,7 +1,7 @@
 ## 1. Clone the Repository
 ```
 git clone https://github.com/LydiaSierra/GeDocs.git
-cd GecDosc
+cd GecDocs
 ```
 ## 2. Install Backend Dependencies
 
