@@ -16,8 +16,7 @@
 
 - [X] Create component diagrams.
 
-<img width="1689" height="781" alt="GeDocs_ComponentDiagram (1) drawio" src="https://github.com/user-attachments/assets/58e94314-9d35-4ee5-8f1b-8f18a61fffb9" />
-
+![GeDocs_ComponentDiagram (1)](https://github.com/user-attachments/assets/a6460841-f768-407b-90b0-bf2c7f0500b3)
 
 
 - [X] Write glossary of technical terms.  
