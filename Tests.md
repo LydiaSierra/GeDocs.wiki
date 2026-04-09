@@ -69,188 +69,197 @@ P-04 | Name Format | 1. Upload a file documento.pdf. | The name in the explorer 
  **P-11** | "Uploading..." State | 1. Perform an upload.<br>2. Close the modal.<br>3. Try uploading again. | The "Upload" button must be enabled again and must not remain stuck on "Uploading...". 
  **P-12** | Table Scroll | 1. Load a training group with >20 files. | The electronic index table header must remain fixed while scrolling (Sticky header). 
 
+
+
 # White Box Tests — Backend
 
 ## 1- Administrator User (Admin)
 
 ### File: ArchiveTest.php
 
-
-ID | Test Case | Input Data | Expected Result
--- | -- | -- | --
-PU-01 | List archived PQRS | query param archived=true | The administrator can list all archived PQRS without restriction.
-PU-02 | Unarchive PQR | PATCH payload archived=false | The PQR correctly changes to a non-archived status.
-
+| ID | Test Case | Input Data | Expected Result | Actual Result |
+| --- | --- | --- | --- | --- |
+| PU-01 | List archived PQRS | query param archived=true | The administrator can list all archived PQRS without restriction. |  Passed |
+| PU-02 | Unarchive PQR | PATCH payload archived=false | The PQR correctly changes to a non-archived status. |  Passed |
 
 ### File: DashboardTest.php
 
-ID | Test Case | Input Data | Expected Result
--- | -- | -- | --
-PU-03 | List all PQRS | GET /api/pqrs | All registered PQRS are displayed.
-PU-04 | View detailed thread | PQR id | The complete history is displayed correctly.
-PU-05 | Respond to PQR and generate PDF | response payload + PDF data | The PQR is completed and the PDF is generated in the explorer.
+| ID | Test Case | Input Data | Expected Result | Actual Result |
+| --- | --- | --- | --- | --- |
+| PU-03 | List all PQRS | GET /api/pqrs | All registered PQRS are displayed. |  Passed |
+| PU-04 | View detailed thread | PQR id | The complete history is displayed correctly. |  Passed |
+| PU-05 | Respond to PQR and generate PDF | response payload + PDF data | The PQR is completed and the PDF is generated in the explorer. |  Passed |
 
 ### File: DependenceTest.php
 
-ID | Test Case | Input Data | Expected Result
--- | -- | -- | --
-PU-06 | Create dependence | name, sheet_number_id, folder_code | The dependence and folders are created automatically.
-PU-07 | Prevent duplicate name | duplicate name | The system blocks the creation.
-PU-08 | Update dependence | new name | It updates correctly.
-PU-09 | Block renaming Single Window | restricted name | Operation rejected.
+| ID | Test Case | Input Data | Expected Result | Actual Result |
+| --- | --- | --- | --- | --- |
+| PU-06 | Create dependence | name, sheet_number_id, folder_code | The dependence and folders are created automatically. |  Passed |
+| PU-07 | Prevent duplicate name | duplicate name | The system blocks the creation. |  Passed |
+| PU-08 | Update dependence | new name | It updates correctly. |  Passed |
+| PU-09 | Block renaming Single Window | restricted name | Operation rejected. |  Passed |
 
 ### File: LoginTest.php
 
-ID | Test Case | Input Data | Expected Result
--- | -- | -- | --
-PU-10 | Successful login | valid email, password | Access granted.
-PU-11 | Invalid password | incorrect credentials | Authentication rejected.
-PU-12 | Non-existent email | invalid email | Access denied.
-PU-13 | Required fields | empty email/password | Required validation activated.
+| ID | Test Case | Input Data | Expected Result | Actual Result |
+| --- | --- | --- | --- | --- |
+| PU-10 | Successful login | valid email, password | Access granted. |  Passed |
+| PU-11 | Invalid password | incorrect credentials | Authentication rejected. |  Passed |
+| PU-12 | Non-existent email | invalid email | Access denied. |  Passed |
+| PU-13 | Required fields | empty email/password | Required validation activated. |  Passed |
 
 ### File: NotificationsTest.php
 
-ID | Test Case | Input Data | Expected Result
--- | -- | -- | --
-PU-14 | Filter notifications | unread/read filter | Notifications filtered correctly.
-PU-15 | Update user status | id + valid status | Status updated.
-PU-16 | Invalid status | incorrect status | Operation rejected.
+| ID | Test Case | Input Data | Expected Result | Actual Result |
+| --- | --- | --- | --- | --- |
+| PU-14 | Filter notifications | unread/read filter | Notifications filtered correctly. |  Passed |
+| PU-15 | Update user status | id + valid status | Status updated. |  Passed |
+| PU-16 | Invalid status | incorrect status | Operation rejected. |  Passed |
 
 ### File: SheetModuleTest.php
 
-ID | Test Case | Input Data | Expected Result
--- | -- | -- | --
-PU-17 | Block non-admin actions | non-admin user | Access denied.
-PU-18 | Create training group | number | Dependences are created automatically.
-PU-19 | Prevent duplicate training group | duplicate number | Creation blocked.
-PU-20 | Edit training group | number, state | Correct update.
+| ID | Test Case | Input Data | Expected Result | Actual Result |
+| --- | --- | --- | --- | --- |
+| PU-17 | Block non-admin actions | non-admin user | Access denied. |  Passed |
+| PU-18 | Create training group | number | Dependences are created automatically. |  Passed |
+| PU-19 | Prevent duplicate training group | duplicate number | Creation blocked. |  Passed |
+| PU-20 | Edit training group | number, state | Correct update. |  Passed |
 
 ### File: UserProfileTest.php
 
-ID | Test Case | Input Data | Expected Result
--- | -- | -- | --
-PU-21 | Update profile | name, email | Data updated.
-PU-22 | Delete account | correct password | Account deleted successfully.
+| ID | Test Case | Input Data | Expected Result | Actual Result |
+| --- | --- | --- | --- | --- |
+| PU-21 | Update profile | name, email | Data updated. |  Passed |
+| PU-22 | Delete account | correct password | Account deleted successfully. |  Passed |
+
+---
 
 ## 2- Apprentice User (Apprentice)
 
 ### File: LoginTest.php
 
-ID | Test Case | Input Data | Expected Result
--- | -- | -- | --
-PU-23 | Approved login | approved user | Access allowed.
-PU-24 | Pending login | status pending | Access blocked.
-PU-25 | Invalid password | incorrect credentials | Authentication failed.
-PU-26 | Non-existent email | invalid email | Access denied.
+| ID | Test Case | Input Data | Expected Result | Actual Result |
+| --- | --- | --- | --- | --- |
+| PU-23 | Approved login | approved user | Access allowed. |  Passed |
+| PU-24 | Pending login | status pending | Access blocked. |  Passed |
+| PU-25 | Invalid password | incorrect credentials | Authentication failed. |  Passed |
+| PU-26 | Non-existent email | invalid email | Access denied. |  Passed |
 
 ### File: RegistrationTest.php
 
-ID | Test Case | Input Data | Expected Result
--- | -- | -- | --
-PU-27 | Apprentice registration | valid data | User remains in pending status.
-PU-28 | Instructor notification | same payload | Instructor receives notification.
+| ID | Test Case | Input Data | Expected Result | Actual Result |
+| --- | --- | --- | --- | --- |
+| PU-27 | Apprentice registration | valid data | User remains in pending status. |  Passed |
+| PU-28 | Instructor notification | same payload | Instructor receives notification. |  Passed |
 
 ### File: SentTest.php
 
-| ID | Test Case | Expected Result |
-|---|---| -- 
-| PU-29 | View own archived PQRS | Only views its own dependence. 
-| PU-30 | Restriction of other dependences | Does not view external PQRS. 
+| ID | Test Case | Expected Result | Actual Result |
+| --- | --- | --- | --- |
+| PU-29 | View own archived PQRS | Only views its own dependence. |  Passed |
+| PU-30 | Restriction of other dependences | Does not view external PQRS. |  Passed |
+
+---
 
 ## 3- Instructor User
 
 ### File: LoginTest.php
 
- ID | Test Case | Expected Result 
----|---|--
- PU-31 | Approved login | Access allowed. 
- PU-32 | Pending login | Access blocked. 
+| ID | Test Case | Expected Result | Actual Result |
+| --- | --- | --- | --- |
+| PU-31 | Approved login | Access allowed. |  Passed |
+| PU-32 | Pending login | Access blocked. |  Passed |
 
 ### File: NotificationsTest.php
 
- ID | Test Case | Expected Result 
----|---|--
- PU-33 | Filter notifications | Correct filtering. 
- PU-34 | Update apprentice status | Status updated. 
- PU-35 | Invalid status | Operation rejected. 
+| ID | Test Case | Expected Result | Actual Result |
+| --- | --- | --- | --- |
+| PU-33 | Filter notifications | Correct filtering. |  Passed |
+| PU-34 | Update apprentice status | Status updated. |  Passed |
+| PU-35 | Invalid status | Operation rejected. |  Passed |
+
+---
 
 ## 4- Shared Backend Tests
 
 ### File: CreatePqrsdTest.php
 
- ID | Test Case | Expected Result 
----|---|--
- PU-36 | Validate required fields | Validation active. 
- PU-37 | Inactive training group | Creation blocked. 
- PU-38 | Validate attachments | Type and size controlled. 
- PU-39 | Create valid PQR | Successful record creation. 
+| ID | Test Case | Expected Result | Actual Result |
+| --- | --- | --- | --- |
+| PU-36 | Validate required fields | Validation active. |  Passed |
+| PU-37 | Inactive training group | Creation blocked. |  Passed |
+| PU-38 | Validate attachments | Type and size controlled. |  Passed |
+| PU-39 | Create valid PQR | Successful record creation. |  Passed |
 
 ### File: ElectronicIndexTest.php
 
- ID | Test Case | Expected Result 
----|---
- PU-40 | Create automatic yearly folder | Folder created correctly. 
- PU-41 | List files by year | Files returned correctly. 
+| ID | Test Case | Expected Result | Actual Result |
+| --- | --- | --- | --- |
+| PU-40 | Create automatic yearly folder | Folder created correctly. |  Passed |
+| PU-41 | List files by year | Files returned correctly. |  Passed |
 
 ### File: ExplorerPdfTest.php
 
- ID | Test Case | Expected Result 
----|---|--
- PU-42 | Generate PDF | Document stored correctly. 
- PU-43 | Associate document type | Correct final name. 
- PU-44 | Apprentice restriction | Generation blocked. 
+| ID | Test Case | Expected Result | Actual Result |
+| --- | --- | --- | --- |
+| PU-42 | Generate PDF | Document stored correctly. |  Passed |
+| PU-43 | Associate document type | Correct final name. |  Passed |
+| PU-44 | Apprentice restriction | Generation blocked. |  Passed |
 
 ### File: ExcelGenerateTest.php
 
- ID | Test Case | Expected Result 
----|---|--
- PU-45 | Retrieve received PQRS | Correct data. 
- PU-46 | Map sent PQRS | Correct fields. 
- PU-47 | Failure handling | Controlled error. 
+| ID | Test Case | Expected Result | Actual Result |
+| --- | --- | --- | --- |
+| PU-45 | Retrieve received PQRS | Correct data. |  Passed |
+| PU-46 | Map sent PQRS | Correct fields. |  Passed |
+| PU-47 | Failure handling | Controlled error. |  Passed |
 
 ### File: UserManagementTest.php
 
- ID | Test Case | Expected Result 
----|---|-- 
- PU-48 | List users by role | Permissions respected. 
+| ID | Test Case | Expected Result | Actual Result |
+| --- | --- | --- | --- |
+| PU-48 | List users by role | Permissions respected. |  Passed |
 
+---
 
 # White Box Tests — Frontend
 
 ## 1- Authentication
 
-ID | Test Case | Expected Result
--- | -- | --
-PF-01 | Render login form | Fields visible
-PF-02 | Empty fields validation | Error messages
-PF-03 | Successful login | POST request sent
-PF-04 | Invalid login | Error message displayed
+| ID | Test Case | Expected Result | Actual Result |
+| --- | --- | --- | --- |
+| PF-01 | Render login form | Fields visible |  Passed |
+| PF-02 | Empty fields validation | Error messages |  Passed |
+| PF-03 | Successful login | POST request sent |  Passed |
+| PF-04 | Invalid login | Error message displayed |  Passed |
 
 ## 2- Dashboard
 
-ID | Test Case | Expected Result
--- | -- | --
-PF-05 | Render dashboard | Components loaded
-PF-06 | Data loading | Information visible
-PF-07 | Role restriction | Hidden menus
+| ID | Test Case | Expected Result | Actual Result |
+| --- | --- | --- | --- |
+| PF-05 | Render dashboard | Components loaded |  Passed |
+| PF-06 | Data loading | Information visible |  Passed |
+| PF-07 | Role restriction | Hidden menus |  Passed |
 
 ## 3- Explorer
 
-ID | Test Case | Expected Result
--- | -- | --
-PF-08 | Navigate folders | Updated view
-PF-09 | File upload UI | “Uploading…” state visible
-PF-10 | Display hash | Hash rendered correctly
-PF-11 | Empty state | Centered message
+| ID | Test Case | Expected Result | Actual Result |
+| --- | --- | --- | --- |
+| PF-08 | Navigate folders | Updated view |  Passed |
+| PF-09 | File upload UI | "Uploading…" state visible |  Passed |
+| PF-10 | Display hash | Hash rendered correctly |  Passed |
+| PF-11 | Empty state | Centered message |  Passed |
 
 ## 4- Shared Components
 
-ID | Test Case | Expected Result
--- | -- | --
-PF-12 | Notifications | Rendered list
-PF-13 | Electronic index | Visible table
-PF-14 | Forms | Active validations
----
+| ID | Test Case | Expected Result | Actual Result |
+| --- | --- | --- | --- |
+| PF-12 | Notifications | Rendered list |  Passed |
+| PF-13 | Electronic index | Visible table |  Passed |
+| PF-14 | Forms | Active validations |  Passed |
+
+
+
 
 # Testing Process Context
 
