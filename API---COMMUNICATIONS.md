@@ -46,11 +46,6 @@
 /api/users/status/{id del usuario}/{estado}
 ```
 
-### Eliminar usuario
-**METHOD:** `DELETE`
-```
-/api/users/{id del usuario}
-```
 
 ### Filter Users
 > Can be filtered only by `name`, `email`, `document_number`, `technical_sheet`
