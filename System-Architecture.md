@@ -26,10 +26,11 @@
  
 ## Main components
 
-- Navigation bar.
-- Side access menu.
-- Profile.
-- Pie the page.
+- Navigation bar
+- Sidebar menu
+- User profile
+- Footer
+
 
 ## Technologies and tools used
 - Visual Code.
