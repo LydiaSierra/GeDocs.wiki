@@ -24,17 +24,8 @@
 Term | Definition
 -- | --
 PQR | Petitions, Complaints, Claims, and Suggestions.
-GeDocs | Document Management System.
-TRD | Records Retention Table. Classifies documents by retention period.
-Inertia.js | Library that connects Laravel controllers with React components without a separate REST API.
-Sanctum | Laravel package for API token-based authentication.
-Spatie | Laravel library for advanced role and permission management.
-SPA | Single Page Application. The page does not fully reload; content updates dynamically.
-MVC | Model-View-Controller. Software architecture pattern.
-Eloquent | Laravel ORM to interact with the database using PHP.
-SHA-256 | Hash algorithm to detect duplicate documents when uploading files.
+GeDocs | Document Management System SENA.
 PDF/A | ISO format for long-term preservation of electronic documents.
-Soft-delete | Logical deletion: the record is not physically removed but marked as deleted.
 Ficha | Training group composed of instructors and learners.
 Dependency | Organizational unit to which users and PQRs are assigned.
 Ventanilla Única | Role that receives all PQRs and assigns them to the corresponding dependency.
