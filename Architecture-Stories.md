@@ -2,8 +2,9 @@
 
 ### Database (MySQL)
 - [x] Define complete entity-relationship model. 
-   
-![database](https://github.com/user-attachments/assets/31dffca7-c6cb-4f75-aa6c-5dafd6695d5d)
+  
+![diagrama base de datos](https://github.com/user-attachments/assets/e94bed1d-8a1f-47ab-9a7e-2ebbb3dfe71a)
+
 
 ### External Services
 
