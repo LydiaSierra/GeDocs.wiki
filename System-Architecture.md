@@ -16,7 +16,9 @@
 
 
 ## Class diagram
-![diagrama_CLASS-Página-2](https://github.com/user-attachments/assets/07a36906-46af-400a-9f97-8e5c81435588)
+
+<img width="5835" height="2530" alt="Class diagram" src="https://github.com/user-attachments/assets/6776d192-2b4d-482f-a3ca-30807a554f60" />
+
 
 
 ## Navigation diagram
