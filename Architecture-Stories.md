@@ -47,43 +47,24 @@ Term | Definition
 
 ---
 
-# Implemented Stories.
 
-### Authentication and Security
-- **HU001**: Registration, Authentication, and Password Recovery  
-  Status: Implemented 
+# Implemented User Stories
 
-### User and Organization Management
-- **HU002**: User and Role Management  
-  Status: Implemented 
-- **HU003**: Groups and Instructors Management  
-  Status: Implemented 
-- **HU004**: Dependency Management  
-  Status: Implemented 
-
-### Documents and Structure
-- **HU005**: Hierarchical Folder and Series Structure  
-  Status: Implemented 
-- **HU006**: Document Upload and Classification  
-  Status: Implemented 
-
-### Regulation and Traceability
-- **HU007**: Deadline Management and Act Generation  
-  Status: Implemented 
-- **HU008**: PQRS Management  
-  Status: Implemented 
-
-### Document Access and Control
-- **HU009**: Document Search and Download  
-  Status: Implemented 
-- **HU010**: Document Deletion and Restoration  
-  Status: Implemented 
-
-### Automation and Communications
-- **HU011**: Notifications and Automation  
-  Status: Implemented 
-- **HU012**: Archived Communications Management  
-  Status: Implemented 
+| Story  | Module / Functionality                  | Implementation Status |
+|--------|------------------------------------------|-----------------------|
+| HU001  | Registration, Authentication, and Password Recovery | Implemented |
+| HU002  | User and Role Management                 | Implemented |
+| HU003  | Course Sheets and Instructor Management  | Implemented |
+| HU004  | Dependency Management (Series/Subseries) | Implemented |
+| HU005  | Hierarchical Folder Structure            | Implemented |
+| HU006  | Document Upload and Classification       | Implemented |
+| HU007  | Deadline Management and Act Generation   | Implemented |
+| HU008  | PQRS Management                          | Implemented |
+| HU009  | Document Search and Download             | Implemented |
+| HU010  | Document Deletion and Restoration        | Implemented |
+| HU011  | Notifications and Automation             | Implemented |
+| HU012  | Automatic Generation of Acts and Radicados | Implemented |
+| HU013  | Document Download                        | Implemented |
 
 
 # Impact on Security/Performance/Availability.
