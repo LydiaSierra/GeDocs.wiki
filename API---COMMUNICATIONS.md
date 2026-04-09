@@ -52,7 +52,7 @@
 
 **METHOD:** `GET`
 ```
-/api/users/filter?{nombre del filtro}={valor del filtro}
+GET /api/users/filter?{filter_name}={filter_value}
 ```
 
 **Example:**
