@@ -20,7 +20,7 @@
 
 
 ## Navigation diagram
-<img width="999" height="747" alt="Captura de pantalla 2026-03-30 123925" src="https://github.com/user-attachments/assets/cffa186e-3bc5-4258-9b8c-82e1dedbe4e3" />
+![GeDocs_navigation_diagram](https://github.com/user-attachments/assets/63e2d04d-5d7f-4b47-b0d3-086668be06db)
 
 
 ## Architectural Style
