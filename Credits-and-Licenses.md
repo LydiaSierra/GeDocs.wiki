@@ -103,35 +103,11 @@ This section provides context for the project within international standards, na
 
 ## Development Tools
 
-### Code Editor
-
-- Visual Studio Code: Code editor used for development.
-
-### Version Control and Collaboration
-
-- GitHub: Version control and collaboration platform.
-
-### Design
-
-- Figma: UI/UX design and prototyping tool used to create the system mockups and interface designs.
-
-### Database Management
-
-- MySQL Workbench: Visual tool for database design, management, and query execution.
-
-### API Testing
-
-- Postman: Tool used for testing and validating API endpoints during development.
-
-### Backend Tools
-
-- Composer: PHP dependency manager used to install and manage backend packages.
-- Laravel Breeze: Starter kit used as the base authentication scaffolding.
-- Laravel Pint: PHP code formatter used to maintain consistent code style.
-- Laravel Sail: Docker-based development environment for local setup.
-- PEST PHP: Testing framework used for backend unit tests.
-
-### Frontend Tools
-
-- Node.js / npm: JavaScript runtime and package manager used to install and manage frontend dependencies.
-- Vite: Frontend bundler and development server, also used for frontend unit testing.
+- Visual Studio Code — Code editor used for development.
+- GitHub — Version control and collaboration platform.
+- Figma — UI/UX design and prototyping tool used to create the system mockups.
+- Postman — Tool used for testing and validating API endpoints.
+- Laravel Pail ^1.2.2 — Real-time log viewer used during development.
+- Laravel Pint ^1.24 — PHP code formatter.
+- Laravel Sail ^1.41 — Docker-based local development environment.
+- Concurrently ^9.0.1 — Tool to run backend, queue and frontend in parallel.
